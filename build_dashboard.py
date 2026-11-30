@@ -553,7 +553,7 @@ h1{ font-family:var(--font-sans); font-weight:500; font-size:30px; letter-spacin
 .dot.data{ background:var(--status-data); } .dot.neutral{ background:var(--ink-muted); }
 .wl{ display:flex; gap:14px; margin-top:6px; font-size:12px; color:var(--ink-muted); font-family:var(--font-sans); }
 
-.row2{ display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:40px; }
+.row2{ display:grid; grid-template-columns:1fr; gap:16px; margin-bottom:40px; }   /* stacked 11/30: Pipeline Volume sits below What's coming up so it doesn't stretch with the list */
 @media (max-width:900px){ .tiles{ grid-template-columns:repeat(2,1fr); } .row2{ grid-template-columns:1fr; } }
 @media (max-width:560px){ .tiles{ grid-template-columns:1fr; } }
 
