@@ -537,7 +537,9 @@ h1{ font-family:var(--font-sans); font-weight:500; font-size:30px; letter-spacin
 @media (max-width:640px){
   .topline{ flex-direction:column; align-items:flex-start; }
 }
-.tiles{ display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-bottom:16px; }
+.tiles{ display:grid; grid-template-columns:repeat(2,1fr); grid-auto-rows:1fr; gap:16px; margin:0; }   /* 2x2 beside What's coming up, per Homiera 11/30 */
+.topgrid{ display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:16px; align-items:stretch; }
+@media (max-width:1000px){ .topgrid{ grid-template-columns:1fr; } }
 .tile{
   background:var(--surface); border-radius:0; border-left:3px solid var(--rule);
   padding:18px 20px; position:relative;
@@ -554,7 +556,7 @@ h1{ font-family:var(--font-sans); font-weight:500; font-size:30px; letter-spacin
 .wl{ display:flex; gap:14px; margin-top:6px; font-size:12px; color:var(--ink-muted); font-family:var(--font-sans); }
 
 .row2{ display:grid; grid-template-columns:1fr; gap:16px; margin-bottom:40px; }   /* stacked 11/30: Pipeline Volume sits below What's coming up so it doesn't stretch with the list */
-@media (max-width:900px){ .tiles{ grid-template-columns:repeat(2,1fr); } .row2{ grid-template-columns:1fr; } }
+@media (max-width:900px){ .row2{ grid-template-columns:1fr; } }
 @media (max-width:560px){ .tiles{ grid-template-columns:1fr; } }
 
 .upcoming-tile{ background:var(--surface); border-left:3px solid var(--rule); padding:18px 20px; }
@@ -756,12 +758,15 @@ def up_row(p, d, typ):
 up_rows_html = "".join(up_row(p, d, typ) for p, d, typ in upcoming) or '<div class="uprow" style="border-top:none; color:var(--ink-muted);">Nothing in the next 14 days.</div>'
 
 ROW2_HTML = f"""
-<div class="row2">
+<div class="topgrid">
+  {TILES_HTML}
   <div class="upcoming-tile">
     <div class="upcoming-title">What's coming up</div>
     <div class="upcoming-sub">Next 14 days &middot; Proposals due: {len(due_this_week)} &middot; Presentations: {len(presentations_this_week)}{(" &middot; Questions due: " + str(len(questions_this_week))) if questions_this_week else ""}{(" &middot; Meetings: " + str(len(meetings_this_week))) if meetings_this_week else ""}{(" &middot; Responses due: " + str(len(responses_this_week))) if responses_this_week else ""}</div>
     {up_rows_html}
   </div>
+</div>
+<div class="row2">
   <div class="tile iris" style="padding:18px 20px;">
     <div class="tlabel">Pipeline Volume &mdash; Total Projected</div>
     <div class="tnum" style="font-size:28px;">
@@ -1000,7 +1005,6 @@ INTERNAL_HTML = HEAD.replace("__PAGE_TITLE__", "Internal") + f"""
       <div class="asof-date">{AS_OF.strftime('%A, %B %-d, %Y')}</div>
     </div>
   </div>
-  {TILES_HTML}
   {ROW2_HTML}
   <div class="tier-key">
     <span class="tier-key-label">Tier (card top border)</span>

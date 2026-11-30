@@ -54,7 +54,9 @@ h1{ font-family:var(--font-sans); font-weight:500; font-size:30px; letter-spacin
 @media (max-width:640px){
   .topline{ flex-direction:column; align-items:flex-start; }
 }
-.tiles{ display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-bottom:16px; }
+.tiles{ display:grid; grid-template-columns:repeat(2,1fr); grid-auto-rows:1fr; gap:16px; margin:0; }   /* 2x2 beside What's coming up, per Homiera 11/30 */
+.topgrid{ display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:16px; align-items:stretch; }
+@media (max-width:1000px){ .topgrid{ grid-template-columns:1fr; } }
 .tile{
   background:var(--surface); border-radius:0; border-left:3px solid var(--rule);
   padding:18px 20px; position:relative;
@@ -71,7 +73,7 @@ h1{ font-family:var(--font-sans); font-weight:500; font-size:30px; letter-spacin
 .wl{ display:flex; gap:14px; margin-top:6px; font-size:12px; color:var(--ink-muted); font-family:var(--font-sans); }
 
 .row2{ display:grid; grid-template-columns:1fr; gap:16px; margin-bottom:40px; }   /* stacked 11/30: Pipeline Volume sits below What's coming up so it doesn't stretch with the list */
-@media (max-width:900px){ .tiles{ grid-template-columns:repeat(2,1fr); } .row2{ grid-template-columns:1fr; } }
+@media (max-width:900px){ .row2{ grid-template-columns:1fr; } }
 @media (max-width:560px){ .tiles{ grid-template-columns:1fr; } }
 
 .upcoming-tile{ background:var(--surface); border-left:3px solid var(--rule); padding:18px 20px; }
@@ -244,6 +246,8 @@ footer{ margin-top:48px; font-size:11px; color:var(--ink-muted); font-family:var
     </div>
   </div>
   
+<div class="topgrid">
+  
 <div class="tiles">
   <div class="tile">
     <div class="tlabel">In Flight</div>
@@ -270,13 +274,13 @@ footer{ margin-top:48px; font-size:11px; color:var(--ink-muted); font-family:var
   </div>
 </div>
 
-  
-<div class="row2">
   <div class="upcoming-tile">
     <div class="upcoming-title">What's coming up</div>
     <div class="upcoming-sub">Next 14 days &middot; Proposals due: 4 &middot; Presentations: 1 &middot; Questions due: 1 &middot; Meetings: 2 &middot; Responses due: 1</div>
     <div class="uprow today"><span class="update">Mon, Nov 30</span><span class="upname">FactCheck.org<span class="todaypill">Due today</span></span><span class="uptype">Questions due</span></div><div class="uprow"><span class="update">Tue, Dec 1</span><span class="upname">NAI Global</span><span class="uptype">Response due</span></div><div class="uprow"><span class="update">Wed, Dec 2</span><span class="upname">CRI</span><span class="uptype">Proposal due</span></div><div class="uprow"><span class="update">Wed, Dec 2</span><span class="upname">IFRS Foundation</span><span class="uptype">Meeting</span></div><div class="uprow"><span class="update">Fri, Dec 4</span><span class="upname">Aspire Schools</span><span class="uptype">Proposal due</span></div><div class="uprow"><span class="update">Mon, Dec 7</span><span class="upname">American Red Cross</span><span class="uptype">Proposal due</span></div><div class="uprow"><span class="update">Tue, Dec 8</span><span class="upname">Virginia Tourism Corporation</span><span class="uptype">Meeting</span></div><div class="uprow"><span class="update">Fri, Dec 11</span><span class="upname">FactCheck.org</span><span class="uptype">Proposal due</span></div><div class="uprow"><span class="update">Mon, Dec 14</span><span class="upname">American Red Cross</span><span class="uptype">Presentation</span></div>
   </div>
+</div>
+<div class="row2">
   <div class="tile iris" style="padding:18px 20px;">
     <div class="tlabel">Pipeline Volume &mdash; Total Projected</div>
     <div class="tnum" style="font-size:28px;">
