@@ -96,6 +96,8 @@ OWNER = {
     "Virginia Tourism Corporation": "Homiera",
     "NAI Global": "Homiera",
     "USIP": "Homiera",
+    "CRI": "Homiera, Ab",
+    "Aspire Schools": "Homiera, Ab",
     "IFRS Foundation": "Mary Henkin",
     "FactCheck.org": "Ab",
     "Fairfax County EDA": "REQ (Maria Russell)",
