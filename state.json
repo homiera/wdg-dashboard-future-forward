@@ -1579,12 +1579,12 @@
       "date": "2026-12-11",
       "through": null,
       "proposal": "FactCheck.org",
-      "milestone": "Proposal due",
+      "milestone": "Proposal due, 5:00 PM EST",
       "type": "Prospect-set",
       "owner": "Ab",
       "status": "Open",
       "marker": "HARD DEADLINE",
-      "notes": "Per the UPenn Marketplace posting. Time of day and submission method to be confirmed from the RFP.",
+      "notes": "Per the UPenn Marketplace posting (event RFP202700035). Submission method to be confirmed in the event.",
       "tag": ""
     },
     {
@@ -1759,12 +1759,12 @@
       "date": "2026-11-30",
       "through": null,
       "proposal": "FactCheck.org",
-      "milestone": "Questions to be submitted, 5:00 PM",
-      "type": "Internal (team-set)",
+      "milestone": "Questions due, 5:00 PM EST",
+      "type": "Prospect-set",
       "owner": "Ab, Homiera",
       "status": "Open",
       "marker": "",
-      "notes": "Per Homiera 11/30. Confirm the posting's own question deadline and time zone.",
+      "notes": "Confirmed in the posting: question submission closes 11/30 at 5:00 PM EST. Submit through the event's Questions & Answers link.",
       "tag": ""
     },
     {
@@ -2128,16 +2128,16 @@
       "proposal": "FactCheck.org",
       "client": "FactCheck.org (Annenberg Public Policy Center, University of Pennsylvania), website redesign",
       "type": "RFP",
-      "stage": "Questions to be submitted today, 5:00 PM; proposal due 12/11",
+      "stage": "Questions due today, 5:00 PM EST; proposal due 12/11, 5:00 PM EST",
       "key_date": null,
       "key_detail": null,
-      "submit_to": "Via UPenn Marketplace",
+      "submit_to": "UPenn Marketplace (event RFP202700035); contact Emily Witheridge, emwith@upenn.edu",
       "owners": "Ab",
       "named_staff": "Ab, Mary H. (PM lead for the proposal), Kurtis (technical lead)",
       "budget": "$90,000 to $120,000 (target; blended rate of $165/hour, our UPenn partnership rate)",
-      "notes": "New RFP for consideration, found on the UPenn Marketplace: website redesign for factcheck.org. Proposals due 12/11/2026. Current owner is Ab. Mary H. is PM lead for the proposal; Kurtis is technical lead; other team leads pending. Update 11/23: targeting a $90,000 to $120,000 budget range, priced at a $165/hour blended rate (our UPenn partnership rate). Tier 1. Mary H. supports PM-related topics. Update 11/30: FactCheck questions are to be submitted today by 5:00 PM.",
+      "notes": "New RFP for consideration, found on the UPenn Marketplace: website redesign for factcheck.org. Proposals due 12/11/2026. Current owner is Ab. Mary H. is PM lead for the proposal; Kurtis is technical lead; other team leads pending. Update 11/23: targeting a $90,000 to $120,000 budget range, priced at a $165/hour blended rate (our UPenn partnership rate). Tier 1. Mary H. supports PM-related topics. Update 11/30: FactCheck questions are to be submitted today by 5:00 PM. Posting details (11/30): event RFP202700035, released 11/18, questions close 11/30 at 5:00 PM EST (submitted through the event's Questions & Answers link), proposals close 12/11 at 5:00 PM EST. Contact: Emily Witheridge, emwith@upenn.edu.",
       "updated_at": "2026-11-30",
-      "update_note": "Questions to be submitted today by 5:00 PM"
+      "update_note": "Posting confirmed: questions close 11/30 5 PM EST; proposal due 12/11 5 PM EST"
     },
     {
       "proposal": "USIP",
