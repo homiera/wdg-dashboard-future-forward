@@ -163,8 +163,11 @@ RFP_FOLDER_LINK = {
 # Spec/reference deliverables that aren't a formal proposal deck, where
 # relevant. Per Homiera 10/29: Tinuiti got a technical scenario writeup and a
 # proposal doc instead of a formal deck. List of (label, url) per pursuit.
-SPEC_LABEL = {"Columbia Association": "Contract review", "Fairfax County EDA": "Collaboration"}   # row label; default is "Spec deliverables"
+SPEC_LABEL = {"Columbia Association": "Contract review", "Fairfax County EDA": "Collaboration", "NAI Global": "Follow-up responses"}   # row label; default is "Spec deliverables"
 SPEC_LINKS = {
+    "NAI Global": [
+        ("Responses doc (Google Doc)", "https://docs.google.com/document/d/1NNY2iappEGQnG29z8Bj_6-6HvDPq72D_WEZ_45uneW0/edit?tab=t.0"),
+    ],
     "Fairfax County EDA": [
         ("RFP document", "https://drive.google.com/file/d/1RUJGd6u3tCSLUMkHNHAHkxILKPRgO17P/view?usp=sharing"),
         ("RFP content doc", "https://docs.google.com/document/d/15bEoVU6Q30d91XgjFphm4lAi-kSD4heIf-jARkCKnbg/edit?tab=t.0"),
