@@ -250,7 +250,7 @@ def next_proposal_due(prop):
         return cands[0]["date"], cands[0]["milestone"]
     return None, None
 
-UPCOMING_DAYS = 14   # What's Coming Up window, per Homiera 11/23 (was 7)
+UPCOMING_DAYS = 10   # What's Coming Up window, per Homiera 11/30 (was 14, 7 before)
 
 due_this_week = []
 for p in all_props:
@@ -263,7 +263,7 @@ for p in all_props:
             due_this_week.append(p)
 
 # Presentations scheduled this week: rows whose milestone mentions a
-# presentation, not cancelled/complete, dated within the next 14 days.
+# presentation, not cancelled/complete, dated within the next 10 days.
 presentations_this_week = []
 for r in s["rows"]:
     if r["status"] in ("Cancelled", "Complete"):
@@ -313,7 +313,7 @@ for p in due_this_week:
     due_this_week_rows.append((p, d, "SOW due" if (what or "").lower().startswith("sow") else "Proposal due"))
 
 # Consolidated "What's coming up" list: proposals due and presentations in
-# the next 14 days, merged and sorted by date, per Homiera + Dario 10/28
+# the next 10 days, merged and sorted by date, per Homiera + Dario 10/28
 # (replaces two separate stat tiles).
 upcoming = sorted(due_this_week_rows + presentations_this_week + questions_this_week + meetings_this_week + responses_this_week, key=lambda x: x[1])
 
@@ -755,14 +755,14 @@ def up_row(p, d, typ):
     return (f'<div class="{cls}"><span class="update">{esc(fmt_date(d))}</span>'
             f'<span class="upname">{esc(p)}{pill}</span><span class="uptype">{esc(typ)}</span></div>')
 
-up_rows_html = "".join(up_row(p, d, typ) for p, d, typ in upcoming) or '<div class="uprow" style="border-top:none; color:var(--ink-muted);">Nothing in the next 14 days.</div>'
+up_rows_html = "".join(up_row(p, d, typ) for p, d, typ in upcoming) or '<div class="uprow" style="border-top:none; color:var(--ink-muted);">Nothing in the next 10 days.</div>'
 
 ROW2_HTML = f"""
 <div class="topgrid">
   {TILES_HTML}
   <div class="upcoming-tile">
     <div class="upcoming-title">What's coming up</div>
-    <div class="upcoming-sub">Next 14 days &middot; Proposals due: {len(due_this_week)} &middot; Presentations: {len(presentations_this_week)}{(" &middot; Questions due: " + str(len(questions_this_week))) if questions_this_week else ""}{(" &middot; Meetings: " + str(len(meetings_this_week))) if meetings_this_week else ""}{(" &middot; Responses due: " + str(len(responses_this_week))) if responses_this_week else ""}</div>
+    <div class="upcoming-sub">Next 10 days &middot; Proposals due: {len(due_this_week)} &middot; Presentations: {len(presentations_this_week)}{(" &middot; Questions due: " + str(len(questions_this_week))) if questions_this_week else ""}{(" &middot; Meetings: " + str(len(meetings_this_week))) if meetings_this_week else ""}{(" &middot; Responses due: " + str(len(responses_this_week))) if responses_this_week else ""}</div>
     {up_rows_html}
   </div>
 </div>
