@@ -1774,9 +1774,21 @@
       "milestone": "Follow-up responses to NAI Global (Ab owns)",
       "type": "Prospect-set",
       "owner": "Ab",
+      "status": "Complete",
+      "marker": "",
+      "notes": "Sent to Forrest the morning of 12/1.",
+      "tag": "DEADLINE"
+    },
+    {
+      "date": "2026-12-01",
+      "through": null,
+      "proposal": "NAI Global",
+      "milestone": "Technical handoff process write-up to NAI (EOD; Josh drafting)",
+      "type": "Internal (team-set)",
+      "owner": "Homiera, Josh",
       "status": "Open",
       "marker": "",
-      "notes": "Drafted in Slack. Time of day to be confirmed.",
+      "notes": "Homiera sends by end of day 12/1, pending Josh writing it.",
       "tag": "DEADLINE"
     }
   ],
@@ -2083,16 +2095,16 @@
       "proposal": "NAI Global",
       "client": "NAI Global, Website Redesign and Digital Platform Modernization",
       "type": "RFP (via REQ)",
-      "stage": "Submitted 11/23; follow-up responses to NAI due 12/1 (Ab owns)",
+      "stage": "Submitted 11/23; follow-up responses sent 12/1; technical handoff write-up due to NAI by EOD 12/1",
       "key_date": null,
       "key_detail": null,
       "submit_to": "Per invitation (PDF proposal)",
       "owners": "Homiera, Ab, Jake Rambo, Izzy",
       "named_staff": "Homiera, Ab, Jake Rambo, Izzy",
       "budget": "$130,000 to $180,000 (proposed: Phase 1 and discovery; full engagement previously estimated at $300,000 to $500,000)",
-      "notes": "RFP comes from REQ, for whom NAI Global is a current client. Member association seeking a WordPress website design and build. NAI Global had signaled a $100,000 ceiling for the core project, but our read as of 11/17 is a comparable project to the Big I effort, if not bigger, at roughly $400,000+. Homiera will schedule a call with NAI Global and Ab while she prepares the proposal. Maria (REQ) is also scheduling a debrief with us on the RFP. REQ's work for NAI Global is PR and content. Scope: redesign the corporate site and modernize the platform behind roughly 74 member websites on WordPress, with a member-site reference architecture, data integrations (Buildout, api.naiglobal.com, Workvivo), migration, SEO/GEO, accessibility, and governance. NAI Global asks for the earliest credible launch window and does not prescribe a schedule. The RFP states no due date; confirm in the debrief. Update 11/18: Homiera, Ab, and Jake Rambo are meeting 11/19 with decision makers at NAI Global and REQ to learn more about their needs. Update 11/19: the meeting with NAI Global and REQ decision makers was held. Next action: Jake Rambo and Izzy regroup to get a technical walkthrough. Homiera is working on the proposal. Current budget assumption is about $400,000. Update 11/20: the proposal is due today, Friday 11/20. Budget range is $300,000 to $500,000. Update 11/23: the proposal was submitted on 11/23 (it slipped from 11/20). Proposed budget covers Phase 1 and discovery at $130,000 to $180,000. Update 11/30: follow-up responses to NAI Global are due tomorrow, 12/1. Ab owns them and they are drafted in Slack.",
-      "updated_at": "2026-11-30",
-      "update_note": "Follow-up responses due 12/1; Ab owns; drafted in Slack"
+      "notes": "RFP comes from REQ, for whom NAI Global is a current client. Member association seeking a WordPress website design and build. NAI Global had signaled a $100,000 ceiling for the core project, but our read as of 11/17 is a comparable project to the Big I effort, if not bigger, at roughly $400,000+. Homiera will schedule a call with NAI Global and Ab while she prepares the proposal. Maria (REQ) is also scheduling a debrief with us on the RFP. REQ's work for NAI Global is PR and content. Scope: redesign the corporate site and modernize the platform behind roughly 74 member websites on WordPress, with a member-site reference architecture, data integrations (Buildout, api.naiglobal.com, Workvivo), migration, SEO/GEO, accessibility, and governance. NAI Global asks for the earliest credible launch window and does not prescribe a schedule. The RFP states no due date; confirm in the debrief. Update 11/18: Homiera, Ab, and Jake Rambo are meeting 11/19 with decision makers at NAI Global and REQ to learn more about their needs. Update 11/19: the meeting with NAI Global and REQ decision makers was held. Next action: Jake Rambo and Izzy regroup to get a technical walkthrough. Homiera is working on the proposal. Current budget assumption is about $400,000. Update 11/20: the proposal is due today, Friday 11/20. Budget range is $300,000 to $500,000. Update 11/23: the proposal was submitted on 11/23 (it slipped from 11/20). Proposed budget covers Phase 1 and discovery at $130,000 to $180,000. Update 11/30: follow-up responses to NAI Global are due tomorrow, 12/1. Ab owns them and they are drafted in Slack. Update 12/1: the follow-up responses were sent to Forrest this morning. Homiera is following up by end of day with a write-up of our technical handoff process, pending Josh writing it.",
+      "updated_at": "2026-12-01",
+      "update_note": "Follow-ups sent; technical handoff write-up going out EOD (pending Josh)"
     },
     {
       "proposal": "Aspire Schools",
