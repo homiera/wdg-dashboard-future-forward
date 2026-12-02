@@ -1740,7 +1740,7 @@
       "owner": "Homiera, Ab",
       "status": "Open",
       "marker": "HARD DEADLINE",
-      "notes": "Time of day and submission method to be confirmed.",
+      "notes": "In progress to submit today (12/2). Time of day and submission method to be confirmed.",
       "tag": ""
     },
     {
@@ -1789,6 +1789,18 @@
       "status": "Open",
       "marker": "",
       "notes": "Homiera sends by end of day 12/1, pending Josh writing it.",
+      "tag": "DEADLINE"
+    },
+    {
+      "date": "2026-12-04",
+      "through": null,
+      "proposal": "NAI Global",
+      "milestone": "Follow-up to NAI Global: creative and strategic approach walkthrough (this week)",
+      "type": "Internal (team-set)",
+      "owner": "Homiera, Ab",
+      "status": "Open",
+      "marker": "",
+      "notes": "Per Homiera 12/2: follow-up this week with revised pricing (about $50,000 lower). Exact day TBD; 12/4 is the end of the week.",
       "tag": "DEADLINE"
     }
   ],
@@ -2095,16 +2107,16 @@
       "proposal": "NAI Global",
       "client": "NAI Global, Website Redesign and Digital Platform Modernization",
       "type": "RFP (via REQ)",
-      "stage": "Submitted 11/23; follow-up responses sent 12/1; technical handoff write-up due to NAI by EOD 12/1",
+      "stage": "Submitted 11/23; call held 12/2; follow-up on creative and strategic approach this week; pricing being revised down about $50k",
       "key_date": null,
       "key_detail": null,
       "submit_to": "Per invitation (PDF proposal)",
       "owners": "Homiera, Ab, Jake Rambo, Izzy",
       "named_staff": "Homiera, Ab, Jake Rambo, Izzy",
-      "budget": "$130,000 to $180,000 (proposed: Phase 1 and discovery; full engagement previously estimated at $300,000 to $500,000)",
-      "notes": "RFP comes from REQ, for whom NAI Global is a current client. Member association seeking a WordPress website design and build. NAI Global had signaled a $100,000 ceiling for the core project, but our read as of 11/17 is a comparable project to the Big I effort, if not bigger, at roughly $400,000+. Homiera will schedule a call with NAI Global and Ab while she prepares the proposal. Maria (REQ) is also scheduling a debrief with us on the RFP. REQ's work for NAI Global is PR and content. Scope: redesign the corporate site and modernize the platform behind roughly 74 member websites on WordPress, with a member-site reference architecture, data integrations (Buildout, api.naiglobal.com, Workvivo), migration, SEO/GEO, accessibility, and governance. NAI Global asks for the earliest credible launch window and does not prescribe a schedule. The RFP states no due date; confirm in the debrief. Update 11/18: Homiera, Ab, and Jake Rambo are meeting 11/19 with decision makers at NAI Global and REQ to learn more about their needs. Update 11/19: the meeting with NAI Global and REQ decision makers was held. Next action: Jake Rambo and Izzy regroup to get a technical walkthrough. Homiera is working on the proposal. Current budget assumption is about $400,000. Update 11/20: the proposal is due today, Friday 11/20. Budget range is $300,000 to $500,000. Update 11/23: the proposal was submitted on 11/23 (it slipped from 11/20). Proposed budget covers Phase 1 and discovery at $130,000 to $180,000. Update 11/30: follow-up responses to NAI Global are due tomorrow, 12/1. Ab owns them and they are drafted in Slack. Update 12/1: the follow-up responses were sent to Forrest this morning. Homiera is following up by end of day with a write-up of our technical handoff process, pending Josh writing it.",
-      "updated_at": "2026-12-01",
-      "update_note": "Follow-ups sent; technical handoff write-up going out EOD (pending Josh)"
+      "budget": "About $80,000 to $130,000 (revised 12/2: Phase 1 and discovery reduced by about $50,000 from $130,000 to $180,000; revised pricing not yet sent; full engagement previously estimated at $300,000 to $500,000)",
+      "notes": "RFP comes from REQ, for whom NAI Global is a current client. Member association seeking a WordPress website design and build. NAI Global had signaled a $100,000 ceiling for the core project, but our read as of 11/17 is a comparable project to the Big I effort, if not bigger, at roughly $400,000+. Homiera will schedule a call with NAI Global and Ab while she prepares the proposal. Maria (REQ) is also scheduling a debrief with us on the RFP. REQ's work for NAI Global is PR and content. Scope: redesign the corporate site and modernize the platform behind roughly 74 member websites on WordPress, with a member-site reference architecture, data integrations (Buildout, api.naiglobal.com, Workvivo), migration, SEO/GEO, accessibility, and governance. NAI Global asks for the earliest credible launch window and does not prescribe a schedule. The RFP states no due date; confirm in the debrief. Update 11/18: Homiera, Ab, and Jake Rambo are meeting 11/19 with decision makers at NAI Global and REQ to learn more about their needs. Update 11/19: the meeting with NAI Global and REQ decision makers was held. Next action: Jake Rambo and Izzy regroup to get a technical walkthrough. Homiera is working on the proposal. Current budget assumption is about $400,000. Update 11/20: the proposal is due today, Friday 11/20. Budget range is $300,000 to $500,000. Update 11/23: the proposal was submitted on 11/23 (it slipped from 11/20). Proposed budget covers Phase 1 and discovery at $130,000 to $180,000. Update 11/30: follow-up responses to NAI Global are due tomorrow, 12/1. Ab owns them and they are drafted in Slack. Update 12/1: the follow-up responses were sent to Forrest this morning. Homiera is following up by end of day with a write-up of our technical handoff process, pending Josh writing it. Update 12/2: we had a call with NAI Global today and will follow up this week to walk them through our creative and strategic approach. Pricing will be cut by about $50,000, because the members-site piece, once built, will be led and launched primarily by Izzy.",
+      "updated_at": "2026-12-02",
+      "update_note": "Call held 12/2; follow-up this week; pricing down ~$50k (about $80-130k)"
     },
     {
       "proposal": "Aspire Schools",
@@ -2172,16 +2184,16 @@
       "proposal": "CRI",
       "client": "CIR, cir-usa.org website redesign",
       "type": "RFP",
-      "stage": "Tier 3; no questions sent; proposal due 12/2",
+      "stage": "Proposal in progress; submitting today (12/2)",
       "key_date": null,
       "key_detail": null,
       "submit_to": "CIR",
       "owners": "Homiera, Ab",
       "named_staff": "Homiera, Ab",
       "budget": "Under $70,000 (per Homiera 11/30; CIR says its budget is limited, especially the initial buildout, but could expand in future phases)",
-      "notes": "New RFP: redesign of cir-usa.org to replace the 'old website' impression, launch CIR's new brand, organize cases, news and other material, work well on mobile and meet recognized accessibility standards, improve search and AI discovery, and let staff update content and make minor visual changes. Proposals should cover content and usability, search visibility and AI discovery, accessibility, maintenance and support (including ongoing fees and ownership of domain, content, and accounts), plus a detailed budget with phasing options. Tier 3. Proposal due 12/2. Owned by Homiera and Ab. Top priority for the week of 11/30 (CRI, Aspire, and Red Cross proposals). Update 11/30: budget is under $70,000. No questions were sent to CIR.",
-      "updated_at": "2026-11-30",
-      "update_note": "Homiera and Ab own; budget under $70k; no questions sent"
+      "notes": "New RFP: redesign of cir-usa.org to replace the 'old website' impression, launch CIR's new brand, organize cases, news and other material, work well on mobile and meet recognized accessibility standards, improve search and AI discovery, and let staff update content and make minor visual changes. Proposals should cover content and usability, search visibility and AI discovery, accessibility, maintenance and support (including ongoing fees and ownership of domain, content, and accounts), plus a detailed budget with phasing options. Tier 3. Proposal due 12/2. Owned by Homiera and Ab. Top priority for the week of 11/30 (CRI, Aspire, and Red Cross proposals). Update 11/30: budget is under $70,000. No questions were sent to CIR. Update 12/2: the proposal is in progress and will be submitted today.",
+      "updated_at": "2026-12-02",
+      "update_note": "Proposal in progress; submitting today"
     }
   ],
   "focus": {
