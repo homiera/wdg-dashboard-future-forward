@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "focus_note": "- UAE Embassy is back under consideration after being marked withdrawn Oct 19. Due Nov 5, still pending Agital legal and Ab's go/no-go.\n- Open Technology Fund and AKF were both submitted this week (OTF Thu Oct 22, AKF Fri night Oct 23); both confirmed received. Both now awaiting the prospect's next steps.\n- ARC has a presentation meeting Thu Oct 29: 10-minute overview, rest of the hour is ARC's Q&A. Ab confirming attendees.\n- Tinuiti's case-study spec deck was submitted Fri morning Oct 23. Walk-through presentation set for Wed Oct 28, 2-4pm Central; Doug is out, Vajaah/Dario assumed (Ab to confirm).\n- Heritage.org's Stephanie sent a list of follow-up questions after last week's in-person meeting; Ab is drafting responses. Heritage Action (a separate engagement) has discovery complete and is closing on its Phase 2 SOW.\n- Columbia Association remains in contracting.\n- Community of Christ: lost (Homiera confirmed Oct 26); no reason or winning vendor given yet. NLC: no new update this week, still reviewing internally.",
   "rows": [
     {
@@ -1222,9 +1222,9 @@
       "milestone": "Studio.One shares answers with all respondents",
       "type": "Prospect-set",
       "owner": "Ab",
-      "status": "Open",
+      "status": "Cancelled",
       "marker": "",
-      "notes": "EOD.",
+      "notes": "EOD. On hold as of 12/2 (client direction changing).",
       "tag": ""
     },
     {
@@ -1258,9 +1258,9 @@
       "milestone": "Partner selected",
       "type": "Prospect-set",
       "owner": "Ab",
-      "status": "Open",
+      "status": "Cancelled",
       "marker": "",
-      "notes": "Kickoff TBD, pending client budget approval.",
+      "notes": "Kickoff TBD, pending client budget approval. On hold as of 12/2 (client direction changing).",
       "tag": ""
     },
     {
@@ -2035,16 +2035,16 @@
       "proposal": "Studio.One",
       "client": "Web Platform Technology Partner RFP (Studio.One)",
       "type": "RFP (partner / subcontractor to lead agency)",
-      "stage": "Round 2 follow-ups sent Friday 11/20; awaiting Studio.One's next step",
+      "stage": "On hold: client has internal changes to the overall direction; design continues; we follow up when a dev conversation is available",
       "key_date": null,
       "key_detail": null,
       "submit_to": "Kourtney Wong, Studio.One",
       "owners": "Josh, Amanda, Kurtis, Ab, Homiera, Kurt Shadle, Doug, Jake Rambo",
       "named_staff": "Josh, Amanda, Kurtis, Ab, Homiera, Kurt Shadle, Doug, Jake Rambo",
       "budget": "$400,000 to $500,000 (submitted bid, all three phases; Release 1 at $120,000)",
-      "notes": "End client: Wheels Up. Studio.One, the lead agency, seeks a technical partner for a new web platform, starting with a redesigned US marketing site in 2027 (headless CMS; three releases). Two Release 1 estimates requested (front-end only and full-stack), plus order-of-magnitude estimates for Releases 2 and 3. Responses due 11/6; partner selected 11/16. Ab submitted questions 11/2. Internal working session 11/5 with Josh, Amanda, and Kurtis. Proposal submitted by email the morning of 11/9. Submitted at $400,000 to $500,000 for all three phases, with Release 1 at $120,000 (earlier targets: $150,000 to $200,000, then $500,000 to $600,000). RFP is confidential under NDA. Studio.One asked to meet with us for round 2 and was asked for time on Thursday 11/12. They are sharing questions for the meeting on 11/11. Homiera told them we will review the questions and then schedule the right people with them. Round 2 meeting held Monday 11/16 at 1:30 PM. Participating: Kurt Shadle, Kurtis Shaner, Doug, Jake Rambo, and Ab. We are following up with responses to the rest of their questions, sent to Studio.One on Friday 11/20 (originally planned for 11/17). All round 2 follow-ups were sent Friday 11/20.",
-      "updated_at": "2026-11-23",
-      "update_note": "All round 2 follow-ups sent Friday 11/20"
+      "notes": "End client: Wheels Up. Studio.One, the lead agency, seeks a technical partner for a new web platform, starting with a redesigned US marketing site in 2027 (headless CMS; three releases). Two Release 1 estimates requested (front-end only and full-stack), plus order-of-magnitude estimates for Releases 2 and 3. Responses due 11/6; partner selected 11/16. Ab submitted questions 11/2. Internal working session 11/5 with Josh, Amanda, and Kurtis. Proposal submitted by email the morning of 11/9. Submitted at $400,000 to $500,000 for all three phases, with Release 1 at $120,000 (earlier targets: $150,000 to $200,000, then $500,000 to $600,000). RFP is confidential under NDA. Studio.One asked to meet with us for round 2 and was asked for time on Thursday 11/12. They are sharing questions for the meeting on 11/11. Homiera told them we will review the questions and then schedule the right people with them. Round 2 meeting held Monday 11/16 at 1:30 PM. Participating: Kurt Shadle, Kurtis Shaner, Doug, Jake Rambo, and Ab. We are following up with responses to the rest of their questions, sent to Studio.One on Friday 11/20 (originally planned for 11/17). All round 2 follow-ups were sent Friday 11/20. Update 12/2: Studio.One is on hold because of internal changes on the client side regarding the overall direction of the project. They are continuing with design. We will follow up once the opportunity is available for a dev conversation.",
+      "updated_at": "2026-12-02",
+      "update_note": "On hold: client direction changing; design continues; follow up when dev conversation opens"
     },
     {
       "proposal": "Fairfax County EDA",

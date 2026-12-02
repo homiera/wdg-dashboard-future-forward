@@ -23,7 +23,7 @@ def fmt_date(d):
 # ---------------------------------------------------------------------------
 LOST = {"PHI", "AGA", "Community of Christ"}
 WON = {"Columbia Association", "Heritage Action", "Heritage.org", "Appalachian Regional Commission", "USIP"}       # used for win-rate (decided bids)
-PAUSED = {"Tinuiti", "GSA.gov"}   # client paused the process; shown in the Pre-RFPs & Under Consideration section
+PAUSED = {"Tinuiti", "GSA.gov", "Studio.One"}   # client paused the process; shown in the Pre-RFPs & Under Consideration section
 PRE_RFP = {"Aspen Digital", "GSA.gov"}
 CONTRACTING = {"Columbia Association", "Heritage Action", "Heritage.org", "Appalachian Regional Commission", "USIP"}   # status shown as "In Contract"
 # Manual call, not derived from a status field: these are the pursuits whose
