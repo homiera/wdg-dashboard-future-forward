@@ -1735,12 +1735,12 @@
       "date": "2026-12-02",
       "through": null,
       "proposal": "CRI",
-      "milestone": "Proposal due",
+      "milestone": "Proposal submitted (deck sent)",
       "type": "Prospect-set",
       "owner": "Homiera, Ab",
-      "status": "Open",
+      "status": "Complete",
       "marker": "HARD DEADLINE",
-      "notes": "In progress to submit today (12/2). Time of day and submission method to be confirmed.",
+      "notes": "Deck sent 12/2 (evening).",
       "tag": ""
     },
     {
@@ -2196,16 +2196,16 @@
       "proposal": "CRI",
       "client": "CIR, cir-usa.org website redesign",
       "type": "RFP",
-      "stage": "Proposal in progress; submitting today (12/2)",
+      "stage": "Submitted 12/2 (proposal deck sent); awaiting CIR's decision",
       "key_date": null,
       "key_detail": null,
       "submit_to": "CIR",
       "owners": "Homiera, Ab",
       "named_staff": "Homiera, Ab",
       "budget": "$68,000 (proposed budget; ongoing support priced separately: SMS $1,500/month, PSP $200/hour with a 50-hour minimum; Pressable hosting recommended at $350/month)",
-      "notes": "New RFP: redesign of cir-usa.org to replace the 'old website' impression, launch CIR's new brand, organize cases, news and other material, work well on mobile and meet recognized accessibility standards, improve search and AI discovery, and let staff update content and make minor visual changes. Proposals should cover content and usability, search visibility and AI discovery, accessibility, maintenance and support (including ongoing fees and ownership of domain, content, and accounts), plus a detailed budget with phasing options. Tier 3. Proposal due 12/2. Owned by Homiera and Ab. Top priority for the week of 11/30 (CRI, Aspire, and Red Cross proposals). Update 11/30: budget is under $70,000. No questions were sent to CIR. Update 12/2: the proposal is in progress and will be submitted today. Update 12/2: proposed budget is $68,000. Support is set at $1,500 per month for SMS and $200 per hour for PSP with a 50-hour minimum. Pressable is recommended for hosting at $350 per month.",
+      "notes": "New RFP: redesign of cir-usa.org to replace the 'old website' impression, launch CIR's new brand, organize cases, news and other material, work well on mobile and meet recognized accessibility standards, improve search and AI discovery, and let staff update content and make minor visual changes. Proposals should cover content and usability, search visibility and AI discovery, accessibility, maintenance and support (including ongoing fees and ownership of domain, content, and accounts), plus a detailed budget with phasing options. Tier 3. Proposal due 12/2. Owned by Homiera and Ab. Top priority for the week of 11/30 (CRI, Aspire, and Red Cross proposals). Update 11/30: budget is under $70,000. No questions were sent to CIR. Update 12/2: the proposal is in progress and will be submitted today. Update 12/2: proposed budget is $68,000. Support is set at $1,500 per month for SMS and $200 per hour for PSP with a 50-hour minimum. Pressable is recommended for hosting at $350 per month. Update 12/2: the CIR proposal deck was sent on 12/2.",
       "updated_at": "2026-12-02",
-      "update_note": "Budget $68k; support: SMS $1.5k/mo, PSP $200/hr (50 hr min); Pressable $350/mo"
+      "update_note": "Proposal deck sent 12/2; awaiting CIR's decision"
     }
   ],
   "focus": {
