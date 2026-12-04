@@ -1090,9 +1090,9 @@
       "milestone": "Vendor selected / notice of intent to award",
       "type": "Prospect-set",
       "owner": "AKF",
-      "status": "Open",
+      "status": "Cancelled",
       "marker": "",
-      "notes": "",
+      "notes": " Superseded 12/4: AKF added another presentation round on 12/15; new award date TBD.",
       "tag": ""
     },
     {
@@ -1102,9 +1102,9 @@
       "milestone": "Project kickoff",
       "type": "Prospect-set",
       "owner": "AKF",
-      "status": "Open",
+      "status": "Cancelled",
       "marker": "",
-      "notes": "Launch must precede Sept 1, 2027.",
+      "notes": "Launch must precede Sept 1, 2027. Superseded 12/4: AKF added another presentation round on 12/15; new kickoff date TBD.",
       "tag": ""
     },
     {
@@ -1814,6 +1814,18 @@
       "marker": "",
       "notes": "Per Homiera 12/2. Date to be set.",
       "tag": ""
+    },
+    {
+      "date": "2026-12-15",
+      "through": null,
+      "proposal": "American Kidney Fund",
+      "milestone": "Round 3 presentation: measurement, traffic/analytics, and strategy (10:00 to 11:00 AM)",
+      "type": "Prospect-set",
+      "owner": "Vajaah (lead); WDG team TBC",
+      "status": "Open",
+      "marker": "",
+      "notes": "AKF invited us 12/4. WDG team to be confirmed, led by Vajaah.",
+      "tag": ""
     }
   ],
   "summary": [
@@ -1974,16 +1986,16 @@
       "proposal": "American Kidney Fund",
       "client": "American Kidney Fund website redesign and CMS migration RFP",
       "type": "RFP",
-      "stage": "Round 2 presentation held 11/18; follow-up email with deck sent; awaiting AKF decision",
+      "stage": "Invited to next presentation round, Tue 12/15, 10-11 AM (measurement, traffic/analytics, strategy); led by Vajaah",
       "key_date": null,
       "key_detail": "Proposal due; no time or time zone stated",
       "submit_to": "Christine Jackson, digital@kidneyfund.org",
       "owners": "Homiera, Vajaah, Jake Reid, Doug, Kurtis, Dario, Zaid",
       "named_staff": "Homiera, Vajaah, Jake Reid, Doug, Kurtis, Dario, Zaid",
       "budget": "$266,000",
-      "notes": "Submitted 10/26 evening. Confirmed receipt 10/27. Invited to the second round presentations, booked for 11/18 (1.5 to 2 hours). Presenting: Doug, Kurtis, Vajaah, Dario, Mary, Erik G. AKF provided a script for the presentation focused on 6 topics to address. Update 11/18: the round 2 presentation was held. A follow-up email with a copy of the presentation deck was sent to Christine. Awaiting AKF's decision.",
-      "updated_at": "2026-11-18",
-      "update_note": "Round 2 presentation held; follow-up email and deck sent to Christine"
+      "notes": "Submitted 10/26 evening. Confirmed receipt 10/27. Invited to the second round presentations, booked for 11/18 (1.5 to 2 hours). Presenting: Doug, Kurtis, Vajaah, Dario, Mary, Erik G. AKF provided a script for the presentation focused on 6 topics to address. Update 11/18: the round 2 presentation was held. A follow-up email with a copy of the presentation deck was sent to Christine. Awaiting AKF's decision. Update 12/4: AKF invited us to the next round of presentations, focused on measurement, traffic and analytics, and strategy. It is scheduled for 12/15, 10:00 to 11:00 AM. Vajaah leads; the rest of the WDG team is to be confirmed.",
+      "updated_at": "2026-12-04",
+      "update_note": "Invited to next round: presentation 12/15, 10-11 AM (measurement, analytics, strategy); Vajaah leads"
     },
     {
       "proposal": "Open Technology Fund",
