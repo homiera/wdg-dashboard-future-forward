@@ -21,7 +21,7 @@ def fmt_date(d):
 # pursuits stay visible with an In Contract badge. Everything else is
 # bucketed by its own stage text into "in flight."
 # ---------------------------------------------------------------------------
-LOST = {"PHI", "AGA", "Community of Christ"}
+LOST = {"PHI", "AGA", "Community of Christ", "UAE Embassy"}
 WON = {"Columbia Association", "Heritage Action", "Heritage.org", "Appalachian Regional Commission", "USIP"}       # used for win-rate (decided bids)
 PAUSED = {"Tinuiti", "GSA.gov", "Studio.One"}   # client paused the process; shown in the Pre-RFPs & Under Consideration section
 PRE_RFP = {"Aspen Digital", "GSA.gov"}
@@ -33,7 +33,7 @@ CONTRACTING = {"Columbia Association", "Heritage Action", "Heritage.org", "Appal
 # Technology Fund ("pending OTF's next steps"). UAE Embassy's "pending ...
 # decision" is WDG's own internal/legal call, not the client's, so it's
 # left out of this set on purpose.
-AWAITING_DECISION = {"NLC", "UAE Embassy", "American Kidney Fund", "Open Technology Fund", "Fairfax County EDA", "NAI Global", "CRI", "IFRS Foundation"}   # per Homiera 11/18: nothing pending on our side
+AWAITING_DECISION = {"NLC", "American Kidney Fund", "Open Technology Fund", "Fairfax County EDA", "NAI Global", "CRI", "IFRS Foundation"}   # per Homiera 11/18: nothing pending on our side
 
 # Per-pursuit badge text for the "In Flight" bucket, per Homiera 10/28.
 # Falls back to "In Flight" for anything not listed here. This also drives

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "focus_note": "- UAE Embassy is back under consideration after being marked withdrawn Oct 19. Due Nov 5, still pending Agital legal and Ab's go/no-go.\n- Open Technology Fund and AKF were both submitted this week (OTF Thu Oct 22, AKF Fri night Oct 23); both confirmed received. Both now awaiting the prospect's next steps.\n- ARC has a presentation meeting Thu Oct 29: 10-minute overview, rest of the hour is ARC's Q&A. Ab confirming attendees.\n- Tinuiti's case-study spec deck was submitted Fri morning Oct 23. Walk-through presentation set for Wed Oct 28, 2-4pm Central; Doug is out, Vajaah/Dario assumed (Ab to confirm).\n- Heritage.org's Stephanie sent a list of follow-up questions after last week's in-person meeting; Ab is drafting responses. Heritage Action (a separate engagement) has discovery complete and is closing on its Phase 2 SOW.\n- Columbia Association remains in contracting.\n- Community of Christ: lost (Homiera confirmed Oct 26); no reason or winning vendor given yet. NLC: no new update this week, still reviewing internally.",
   "rows": [
     {
@@ -994,9 +994,9 @@
       "milestone": "Notice of intent to award",
       "type": "Prospect-set",
       "owner": "Embassy",
-      "status": "Open",
+      "status": "Cancelled",
       "marker": "",
-      "notes": "Contract negotiation and finalization Nov 17 to Dec 1. Original Embassy date; under revision after the evaluation delay.",
+      "notes": "Contract negotiation and finalization Nov 17 to Dec 1. Original Embassy date; under revision after the evaluation delay. Closed 12/4 (no go).",
       "tag": ""
     },
     {
@@ -1030,9 +1030,9 @@
       "milestone": "Anticipated contract award",
       "type": "Prospect-set",
       "owner": "Embassy",
-      "status": "Open",
+      "status": "Cancelled",
       "marker": "",
-      "notes": "Original Embassy date; under revision after the evaluation delay.",
+      "notes": "Original Embassy date; under revision after the evaluation delay. Closed 12/4 (no go).",
       "tag": ""
     },
     {
@@ -1042,9 +1042,9 @@
       "milestone": "Project kickoff (week of Dec 7)",
       "type": "Prospect-set",
       "owner": "Embassy",
-      "status": "Open",
+      "status": "Cancelled",
       "marker": "",
-      "notes": "Original Embassy date; under revision after the evaluation delay.",
+      "notes": "Original Embassy date; under revision after the evaluation delay. Closed 12/4 (no go).",
       "tag": ""
     },
     {
@@ -1546,9 +1546,9 @@
       "milestone": "Embassy status update expected (week of Nov 16)",
       "type": "Prospect-set",
       "owner": "Embassy",
-      "status": "Open",
+      "status": "Cancelled",
       "marker": "",
-      "notes": "Evaluation delayed; Embassy to share our status and any next steps.",
+      "notes": "Evaluation delayed; Embassy to share our status and any next steps. Closed 12/4 (no go).",
       "tag": ""
     },
     {
@@ -1920,16 +1920,21 @@
       "proposal": "UAE Embassy",
       "client": "Website Operations and Strategic Digital Services, RFP Ver. 2.1",
       "type": "RFP",
-      "stage": "Submitted 11/2; Embassy evaluation delayed; status update expected next week",
+      "stage": "Lost 12/4: UAE Embassy told us no go; feedback to follow",
       "key_date": null,
-      "key_detail": "Interview scheduling anticipated week of Nov 9, if we advance",
+      "key_detail": "No open date; pursuit closed",
       "submit_to": "Jeff Joseph, at the address the RFP came from",
       "owners": "Homiera, Design Team, Ab, GoFish Digital",
       "named_staff": "Homiera, Design Team, Ab, GoFish Digital",
       "budget": "$234,000 (initial year investment)",
-      "notes": "Proposal submitted 11/2 by Melissa (GFD) via email, cc'ing and introducing Ab/WDG. Submission confirmed with Melissa on 11/5. Bid: $234,000 initial year investment. Anticipated next step: interview scheduling the week of Nov 9, if we advance to that round. Embassy timeline: initial evaluation Nov 3 to 6, interviews week of Nov 9, reference checks Nov 12 to 16, notice of intent to award Nov 17, contract negotiation Nov 17 to Dec 1, anticipated award Dec 2, kickoff week of Dec 7. As of 11/13 the Embassy has delayed its evaluation process. An update on our status and any next steps should come next week (week of 11/16). The earlier Embassy timeline dates are under revision.",
-      "updated_at": "2026-11-13",
-      "update_note": "Embassy evaluation delayed; update on status and next steps expected next week"
+      "notes": "Proposal submitted 11/2 by Melissa (GFD) via email, cc'ing and introducing Ab/WDG. Submission confirmed with Melissa on 11/5. Bid: $234,000 initial year investment. Anticipated next step: interview scheduling the week of Nov 9, if we advance to that round. Embassy timeline: initial evaluation Nov 3 to 6, interviews week of Nov 9, reference checks Nov 12 to 16, notice of intent to award Nov 17, contract negotiation Nov 17 to Dec 1, anticipated award Dec 2, kickoff week of Dec 7. As of 11/13 the Embassy has delayed its evaluation process. An update on our status and any next steps should come next week (week of 11/16). The earlier Embassy timeline dates are under revision. Update 12/4: the Embassy told us this is a no go. Feedback is to be determined.",
+      "updated_at": "2026-12-04",
+      "update_note": "No go from UAE Embassy; feedback TBD",
+      "loss_reason": "Feedback to be determined.",
+      "loss_timeline": [
+        "Nov 2: Proposal submitted by Melissa (GFD) via email, with Ab/WDG introduced.",
+        "Dec 4: UAE Embassy told us no go. Feedback to be determined."
+      ]
     },
     {
       "proposal": "Appalachian Regional Commission",
