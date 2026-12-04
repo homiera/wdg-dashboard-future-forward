@@ -1826,6 +1826,18 @@
       "marker": "",
       "notes": "AKF invited us 12/4. WDG team to be confirmed, led by Vajaah.",
       "tag": ""
+    },
+    {
+      "date": null,
+      "through": null,
+      "proposal": "Appalachian Regional Commission",
+      "milestone": "Review ARC's redlined contract (received 12/4)",
+      "type": "Internal (team-set)",
+      "owner": "Ab, Homiera",
+      "status": "Open",
+      "marker": "",
+      "notes": "Contract effective date requested by ARC is 12/14/2026.",
+      "tag": ""
     }
   ],
   "summary": [
@@ -2000,22 +2012,23 @@
       "proposal": "Appalachian Regional Commission",
       "client": "ARC.gov Web Development and Managed Hosting Services",
       "type": "RFP",
-      "stage": "Verbal award received 11/19; Ab drafting the contract (effective 12/14/2026 requested); onboarding scheduled, with another vendor in play",
+      "stage": "Verbal award 11/19; ARC sent back a redlined contract 12/4 for our review (effective 12/14/2026 requested)",
       "key_date": null,
       "key_detail": "Contract being drafted by Ab",
       "submit_to": "contracts@arc.gov",
       "owners": "Ab, Kurt Shadle, Kurtis, Vajaah",
       "named_staff": "Ab, Kurt Shadle, Kurtis, Vajaah",
       "budget": "$71,100 (SMS retainer $36,000 + PSP retainer $35,100; PSP is 15 hours/month at $195/hour)",
-      "notes": "ARC gave WDG a verbal award notice on 11/19 for the SMS/PSP retainer model we proposed on 11/12. SMS is $36,000 and PSP is $35,100 (15 hours per month at $195 per hour), $71,100 combined. Ab is drafting the contract. ARC asked for the contract to be effective 12/14/2026 through 12/31/2027. Earlier: Andrea requested a copy of the deck used during the 10/29 presentation. Update 11/23: ARC Maintenance onboarding is scheduled; contracting is still TBD. Update 12/2: Homiera will follow up with Andrea on a quick write-up of our onboarding process, since another vendor is in play, plus our typical checklist of access requests.",
-      "updated_at": "2026-12-02",
-      "update_note": "Homiera to send Andrea onboarding write-up and typical access checklist (another vendor in play)",
+      "notes": "ARC gave WDG a verbal award notice on 11/19 for the SMS/PSP retainer model we proposed on 11/12. SMS is $36,000 and PSP is $35,100 (15 hours per month at $195 per hour), $71,100 combined. Ab is drafting the contract. ARC asked for the contract to be effective 12/14/2026 through 12/31/2027. Earlier: Andrea requested a copy of the deck used during the 10/29 presentation. Update 11/23: ARC Maintenance onboarding is scheduled; contracting is still TBD. Update 12/2: Homiera will follow up with Andrea on a quick write-up of our onboarding process, since another vendor is in play, plus our typical checklist of access requests. Update 12/4: ARC sent in their redlined contract for our review.",
+      "updated_at": "2026-12-04",
+      "update_note": "ARC sent redlined contract 12/4 for our review",
       "pm": "Kurt Shadle (likely)",
       "notes_bullets": [
+        "ARC sent back a redlined contract 12/4; with us for review",
         "Verbal award 11/19 for the SMS/PSP retainer model proposed 11/12",
+        "Ab drafted the contract; ARC wants it effective 12/14/2026 to 12/31/2027",
+        "Onboarding scheduled",
         "$71,100 total: SMS $36,000 + PSP $35,100 (15 hrs/month at $195)",
-        "Ab drafting the contract; ARC wants it effective 12/14/2026 to 12/31/2027",
-        "Onboarding scheduled; contracting still TBD",
         "Homiera to follow up with Andrea: onboarding write-up (another vendor in play) and typical access checklist",
         "Andrea asked for the 10/29 presentation deck"
       ]
