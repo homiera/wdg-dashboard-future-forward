@@ -401,6 +401,7 @@ def card_data(prop):
         "owner": OWNER.get(prop, "TBD"),               # Owner (accountable party), per Homiera 10/28
         "stage": su.get("stage", ""),                 # Stage details
         "notes": su.get("notes", ""),                 # Description / latest notes
+        "notes_bullets": su.get("notes_bullets") or [],   # short bullet version of the notes (12/4), shown in the detail view when present
         "pm": su.get("pm"),
         "updated_at": su.get("updated_at"),           # date of last update Homiera gave; drives the New Updates tag
         "update_note": su.get("update_note", ""),
@@ -644,6 +645,8 @@ h2.section:first-of-type{ border-top:none; padding-top:0; }
 
 .pdetail{ display:none; }
 .pdetail .row{ margin-bottom:6px; }
+.notelist{ margin:4px 0 0 0; padding-left:18px; }
+.notelist li{ margin:0 0 4px 0; }
 .pdetail .k{ color:var(--ink); font-weight:500; }
 .placeholder{ color:var(--ink-muted); font-style:italic; }
 .slackrow{ margin-top:14px !important; padding-top:14px; border-top:1px solid var(--rule); }
@@ -710,6 +713,8 @@ h2.section:first-of-type{ border-top:none; padding-top:0; }
 .modal-badge.neutral{ background:var(--status-neutral); color:var(--status-neutral-ink); }
 .modal-badge.yellow{ background:var(--status-yellow); color:var(--status-yellow-ink); }
 .modal-title{ font-family:var(--font-sans); font-weight:500; font-size:22px; margin:0 0 16px 0; letter-spacing:-.01em; }
+.modal-box .notelist{ margin:6px 0 0 0; padding-left:20px; }
+.modal-box .notelist li{ margin:0 0 5px 0; }
 .modal-box .row{ margin-bottom:10px; font-size:13.5px; color:var(--ink-muted); line-height:1.5; font-family:var(--font-sans); }
 .modal-box .k{ color:var(--ink); font-weight:500; }
 
@@ -787,6 +792,7 @@ ROW2_HTML = f"""
 """
 
 def card_html(c, i):
+    notes_block = ('<ul class="notelist">' + ''.join('<li>' + esc(b) + '</li>' for b in c['notes_bullets']) + '</ul>') if c.get('notes_bullets') else ' ' + esc(c['notes'])
     tier = f'<span class="placeholder">TBD</span>' if c["tier"] == "TBD" else f"Tier {esc(c['tier'])}"
     tier_class = f" tier-{c['tier']}" if c["tier"] != "TBD" else ""
     passed = '<span class="datepassed">date passed</span>' if c["date_passed"] else ""
@@ -828,7 +834,7 @@ def card_html(c, i):
         {('<div class="row"><span class="k">WDG PM:</span> ' + esc(c['pm']) + '</div>') if c.get('pm') else ''}
         <div class="row"><span class="k">Deck:</span> {deck}</div>
         <div class="row"><span class="k">RFP docs folder:</span> {rfp_folder}</div>
-        <div class="row"><span class="k">Notes:</span> {esc(c['notes'])}</div>
+        <div class="row"><span class="k">Notes:</span>{notes_block}</div>
         {spec_row}
         <div class="row slackrow">{go_to_slack}</div>
       </div>

@@ -1843,7 +1843,14 @@
       "notes": "Being set up as a Discovery phase followed by an Implementation phase. Intending to begin Discovery while WDG and Heritage legal teams finalize the MSA. The SOW and MSA are both in legal review (as of 11/13). Update 11/18: WDG sent MSA redlines back to the client for review and agreement. This single MSA covers both Heritage.org and Heritage Action.",
       "updated_at": "2026-11-19",
       "update_note": "Michael Feder will PM the Heritage projects",
-      "pm": "Michael Feder"
+      "pm": "Michael Feder",
+      "notes_bullets": [
+        "MSA redlines sent back to the client 11/18; awaiting review and agreement",
+        "One MSA covers both Heritage.org and Heritage Action",
+        "SOW and MSA both in legal review (as of 11/13)",
+        "Plan: Discovery phase, then Implementation phase",
+        "Discovery can start while legal finalizes the MSA"
+      ]
     },
     {
       "proposal": "Heritage Action",
@@ -1859,7 +1866,13 @@
       "notes": "Discovery engagement complete. Phase 2 SOW is with the client for review as of 10/30. Adding a new SOW for SMS support on their current site until the new site launches at the end of Phase 2. Scoping and pricing to be determined 11/5. Discovery invoices all due. Update 11/19: the MSA redlines WDG sent back to the client on 11/18 cover both Heritage Action and Heritage.org (one MSA). Awaiting the client's review and agreement.",
       "updated_at": "2026-11-19",
       "update_note": "Michael Feder will PM the Heritage projects",
-      "pm": "Michael Feder"
+      "pm": "Michael Feder",
+      "notes_bullets": [
+        "Awaiting client review of the MSA redlines sent 11/18 (one MSA covers both orgs)",
+        "Discovery complete; invoices all due",
+        "Phase 2 SOW with the client for review since 10/30",
+        "New SOW planned for SMS support on the current site until the new site launches at the end of Phase 2"
+      ]
     },
     {
       "proposal": "Columbia Association",
@@ -1876,7 +1889,15 @@
       "updated_at": "2026-11-18",
       "update_note": "Columbia signed; administrative kickoff next week, project kickoff early December",
       "close_date": "2026-11-16",
-      "pm": "Mary Henkin"
+      "pm": "Mary Henkin",
+      "notes_bullets": [
+        "Contract fully executed; Columbia signed 11/18",
+        "Administrative kickoff week of 11/23; project kickoff early December",
+        "Mary preparing for the project from the PM side",
+        "Technical Road Map is the source of truth for scope after Discovery",
+        "Homiera and Sheila setting the payment schedule approach",
+        "Sales debrief held 11/10"
+      ]
     },
     {
       "proposal": "Community of Christ",
@@ -1895,6 +1916,14 @@
         "Sept 30: Proposal submitted on time, with spec work included. WDG was the only respondent to do both.",
         "Oct 14: Met with the client (\"Christ Conversations\").",
         "Oct 26: Loss confirmed."
+      ],
+      "notes_bullets": [
+        "Lost 10/26: client chose a vendor with more international and multilingual experience",
+        "Submitted on time 9/30 with spec work; only respondent to do both",
+        "Met the client 10/14 (\"Christ Conversations\")",
+        "RFP and PRD conflicted on scope (unified Resources site)",
+        "Completion required by 7/1/2028",
+        "Jake Reid led discovery"
       ]
     },
     {
@@ -1908,7 +1937,14 @@
       "owners": "Ab, Vajaah, Dario, Kurtis",
       "named_staff": "Ab, Vajaah, Dario, Kurtis",
       "budget": "$25,000 to $30,000 annual (client target)",
-      "notes": "Update 11/3: Tinuiti paused its RFP process due to internal reshuffling. Targeting Q1 2027. This originated as a retainer opportunity. Oct 28 meeting: Vajaah to share the Go Fish Digital work discussed as a reference. Jessica Lingle to regroup internally on priorities and budget. Ab to review the proposed engagement options. We did not do a formal deck for this proposal."
+      "notes": "Update 11/3: Tinuiti paused its RFP process due to internal reshuffling. Targeting Q1 2027. This originated as a retainer opportunity. Oct 28 meeting: Vajaah to share the Go Fish Digital work discussed as a reference. Jessica Lingle to regroup internally on priorities and budget. Ab to review the proposed engagement options. We did not do a formal deck for this proposal.",
+      "notes_bullets": [
+        "Paused 11/3: client internal reshuffling; targeting Q1 2027",
+        "Began as a retainer opportunity",
+        "10/28 meeting: Vajaah to share Go Fish Digital work as a reference",
+        "Jessica Lingle regrouping on priorities and budget; Ab reviewing engagement options",
+        "No formal deck"
+      ]
     },
     {
       "proposal": "PHI",
@@ -1926,6 +1962,12 @@
       "loss_timeline": [
         "Oct 2: Proposal submitted as a single PDF, 12 pages maximum.",
         "Oct 13: PHI told WDG no."
+      ],
+      "notes_bullets": [
+        "Lost 10/13 on price",
+        "Submitted 10/2 as a single PDF (12 pages max)",
+        "Phase 1 had to finish before 1/8/2027 (schedule table says 1/11)",
+        "Remaining 2026 interview and kickoff dates will not occur; kept for the record"
       ]
     },
     {
@@ -1946,6 +1988,12 @@
       "loss_timeline": [
         "Nov 2: Proposal submitted by Melissa (GFD) via email, with Ab/WDG introduced.",
         "Dec 4: UAE Embassy told us no go. Feedback to be determined."
+      ],
+      "notes_bullets": [
+        "No go from the Embassy 12/4; feedback to be determined",
+        "Bid: $234,000 initial year investment",
+        "Submitted 11/2 by Melissa (GFD), with Ab/WDG introduced; receipt confirmed 11/5",
+        "Embassy delayed its evaluation (as of 11/13); original timeline revised"
       ]
     },
     {
@@ -1962,7 +2010,15 @@
       "notes": "ARC gave WDG a verbal award notice on 11/19 for the SMS/PSP retainer model we proposed on 11/12. SMS is $36,000 and PSP is $35,100 (15 hours per month at $195 per hour), $71,100 combined. Ab is drafting the contract. ARC asked for the contract to be effective 12/14/2026 through 12/31/2027. Earlier: Andrea requested a copy of the deck used during the 10/29 presentation. Update 11/23: ARC Maintenance onboarding is scheduled; contracting is still TBD. Update 12/2: Homiera will follow up with Andrea on a quick write-up of our onboarding process, since another vendor is in play, plus our typical checklist of access requests.",
       "updated_at": "2026-12-02",
       "update_note": "Homiera to send Andrea onboarding write-up and typical access checklist (another vendor in play)",
-      "pm": "Kurt Shadle (likely)"
+      "pm": "Kurt Shadle (likely)",
+      "notes_bullets": [
+        "Verbal award 11/19 for the SMS/PSP retainer model proposed 11/12",
+        "$71,100 total: SMS $36,000 + PSP $35,100 (15 hrs/month at $195)",
+        "Ab drafting the contract; ARC wants it effective 12/14/2026 to 12/31/2027",
+        "Onboarding scheduled; contracting still TBD",
+        "Homiera to follow up with Andrea: onboarding write-up (another vendor in play) and typical access checklist",
+        "Andrea asked for the 10/29 presentation deck"
+      ]
     },
     {
       "proposal": "AGA",
@@ -1980,6 +2036,11 @@
       "loss_timeline": [
         "Oct 9: Proposal submitted.",
         "Oct 19: AGA told WDG no. Ab offered to present WDG's spec and recommendations once AGA finishes reviewing finalists; no date set."
+      ],
+      "notes_bullets": [
+        "Lost 10/19: AGA chose another vendor",
+        "Submitted 10/9",
+        "Ab offered to present our spec and recommendations after AGA's finalist review; no date set"
       ]
     },
     {
@@ -1995,7 +2056,14 @@
       "budget": "$266,000",
       "notes": "Submitted 10/26 evening. Confirmed receipt 10/27. Invited to the second round presentations, booked for 11/18 (1.5 to 2 hours). Presenting: Doug, Kurtis, Vajaah, Dario, Mary, Erik G. AKF provided a script for the presentation focused on 6 topics to address. Update 11/18: the round 2 presentation was held. A follow-up email with a copy of the presentation deck was sent to Christine. Awaiting AKF's decision. Update 12/4: AKF invited us to the next round of presentations, focused on measurement, traffic and analytics, and strategy. It is scheduled for 12/15, 10:00 to 11:00 AM. Vajaah leads; the rest of the WDG team is to be confirmed.",
       "updated_at": "2026-12-04",
-      "update_note": "Invited to next round: presentation 12/15, 10-11 AM (measurement, analytics, strategy); Vajaah leads"
+      "update_note": "Invited to next round: presentation 12/15, 10-11 AM (measurement, analytics, strategy); Vajaah leads",
+      "notes_bullets": [
+        "Next round: presentation Tue 12/15, 10-11 AM (measurement, traffic/analytics, strategy)",
+        "Vajaah leads; rest of the WDG team to be confirmed",
+        "Round 2 held 11/18; deck sent to Christine afterward",
+        "Round 2 team: Doug, Kurtis, Vajaah, Dario, Mary, Erik G.",
+        "Proposal submitted 10/26; receipt confirmed 10/27"
+      ]
     },
     {
       "proposal": "Open Technology Fund",
@@ -2010,7 +2078,13 @@
       "budget": "$86,000",
       "notes": "Submitted 10/23. Confirmed receipt via text with Ab. Second round presentation and Q&A with OTF was held Monday morning 11/16 (moved from 11/13) and went well. Presenting: Doug, Vaj, Dario, Ab. Waiting on OTF for next steps. As of 11/19, OTF is expected to have an answer by Monday 11/23.",
       "updated_at": "2026-11-19",
-      "update_note": "OTF expected to give an answer by Monday 11/23"
+      "update_note": "OTF expected to give an answer by Monday 11/23",
+      "notes_bullets": [
+        "Round 2 presentation and Q&A held 11/16; went well",
+        "Waiting on OTF for next steps (answer was expected by 11/23)",
+        "Presenters: Doug, Vaj, Dario, Ab",
+        "Submitted 10/23"
+      ]
     },
     {
       "proposal": "NLC",
@@ -2025,7 +2099,12 @@
       "budget": "$348,500",
       "notes": "Proposal submitted 08/31. 2nd Round Presentation was on 10/14/2026. Pending decision. Update 11/19: Ab is having lunch with NLC after Thanksgiving (date TBD).",
       "updated_at": "2026-11-19",
-      "update_note": "Ab having lunch with NLC after Thanksgiving (date TBD)"
+      "update_note": "Ab having lunch with NLC after Thanksgiving (date TBD)",
+      "notes_bullets": [
+        "2nd round presentation held 10/14; decision pending",
+        "Ab having lunch with NLC after Thanksgiving (date TBD)",
+        "Submitted 8/31"
+      ]
     },
     {
       "proposal": "Aspen Digital",
@@ -2040,7 +2119,12 @@
       "budget": "TBD",
       "notes": "New as of Oct 13. Talking with Aspen Digital/Aspen Institute contacts this week to help shape their RFP before it's issued. No document, budget, or dates exist yet \u2014 nothing to commit to on paper. Update 11/13: our team has drafted the RFP and it is in internal review.",
       "updated_at": "2026-11-13",
-      "update_note": "RFP drafted by our team; in internal review"
+      "update_note": "RFP drafted by our team; in internal review",
+      "notes_bullets": [
+        "Our team drafted their RFP; in internal review (as of 11/13)",
+        "We are helping shape the RFP before it is issued",
+        "No budget or dates yet"
+      ]
     },
     {
       "proposal": "NTSB",
@@ -2055,7 +2139,13 @@
       "budget": "$250,000",
       "notes": "Pending NTSB financial meeting and decision. Quote submitted. WDG, WPVIP, and Vertosoft partnering for a unified contract approach under the GSA schedule. Update 10/29: NTSB financial meeting has been pushed to November. Homiera to check in with James by mid-November. Update 11/18: NTSB is reportedly meeting with its finance team in December (not yet confirmed). Next check-in with NTSB by Dec 7.",
       "updated_at": "2026-11-19",
-      "update_note": "Next check-in with NTSB by Dec 7"
+      "update_note": "Next check-in with NTSB by Dec 7",
+      "notes_bullets": [
+        "Awaiting NTSB finance meeting and decision; reportedly December (unconfirmed)",
+        "Next check-in with NTSB by 12/7",
+        "Quote submitted",
+        "WDG, WPVIP, and Vertosoft partnering on a unified contract under the GSA schedule"
+      ]
     },
     {
       "proposal": "GSA.gov",
@@ -2070,7 +2160,12 @@
       "budget": "TBD",
       "notes": "Lead from WPVIP with the intent to partner. Pending funding and RFP issuance. Potential 2027-2028 opportunity. Paused 11/16: we do not expect to see or hear from them until next year.",
       "updated_at": "2026-11-16",
-      "update_note": "Marked Paused; no activity expected until 2027"
+      "update_note": "Marked Paused; no activity expected until 2027",
+      "notes_bullets": [
+        "Paused 11/16: no word expected until next year",
+        "Lead from WPVIP, with intent to partner",
+        "Pending funding and RFP issuance; potential 2027-2028 opportunity"
+      ]
     },
     {
       "proposal": "Studio.One",
@@ -2085,7 +2180,15 @@
       "budget": "$400,000 to $500,000 (submitted bid, all three phases; Release 1 at $120,000)",
       "notes": "End client: Wheels Up. Studio.One, the lead agency, seeks a technical partner for a new web platform, starting with a redesigned US marketing site in 2027 (headless CMS; three releases). Two Release 1 estimates requested (front-end only and full-stack), plus order-of-magnitude estimates for Releases 2 and 3. Responses due 11/6; partner selected 11/16. Ab submitted questions 11/2. Internal working session 11/5 with Josh, Amanda, and Kurtis. Proposal submitted by email the morning of 11/9. Submitted at $400,000 to $500,000 for all three phases, with Release 1 at $120,000 (earlier targets: $150,000 to $200,000, then $500,000 to $600,000). RFP is confidential under NDA. Studio.One asked to meet with us for round 2 and was asked for time on Thursday 11/12. They are sharing questions for the meeting on 11/11. Homiera told them we will review the questions and then schedule the right people with them. Round 2 meeting held Monday 11/16 at 1:30 PM. Participating: Kurt Shadle, Kurtis Shaner, Doug, Jake Rambo, and Ab. We are following up with responses to the rest of their questions, sent to Studio.One on Friday 11/20 (originally planned for 11/17). All round 2 follow-ups were sent Friday 11/20. Update 12/2: Studio.One is on hold because of internal changes on the client side regarding the overall direction of the project. They are continuing with design. We will follow up once the opportunity is available for a dev conversation.",
       "updated_at": "2026-12-02",
-      "update_note": "On hold: client direction changing; design continues; follow up when dev conversation opens"
+      "update_note": "On hold: client direction changing; design continues; follow up when dev conversation opens",
+      "notes_bullets": [
+        "On hold: client's overall direction is changing; they continue with design",
+        "We follow up when a dev conversation opens",
+        "End client: Wheels Up; new web platform, starting with the US marketing site in 2027",
+        "Submitted 11/9 at $400,000 to $500,000 for all three releases (Release 1 at $120,000)",
+        "Round 2 meeting held 11/16; follow-ups sent 11/20",
+        "RFP is confidential under NDA"
+      ]
     },
     {
       "proposal": "Fairfax County EDA",
@@ -2100,7 +2203,15 @@
       "budget": "$70,000 (WDG's portion of the full REQ proposal)",
       "notes": "REQ is owning this opportunity, with WDG assigned for now. Internal debrief with REQ and WDG held 11/5. Team Activation Brainstorm with REQ on 11/9 at 2:30 PM. Fairfax County Economic Development Authority seeks an integrated marketing and communications firm. WDG fits the web and digital experience section (2.3), which asks for practical improvements to existing platforms over time, not a redesign or rebuild. SEO, AI discovery, content, and reporting need shared ownership across the team. Proposal due 11/18 at 2:00 PM ET. Orals expected weeks of Jan 25 and Feb 5, 2027. Contract begins 4/1/2027, one year plus two one-year renewals. Tier 2 (updated 11/16; previously a Tier 1 working assumption). WDG focus: website and content audit, UX, accessibility, search, analytics, conversion paths, and practical AI recommendations. Collaborative RFP content doc is linked. Homiera is tapping Vajaah for a low-effort strategy review and a potential wireframes spec to include in the deck. Vajaah and Homiera have a work session Tuesday 11/17. Proposal still due 11/18. Update 11/18: Maria Russell (REQ) submitted the proposal on 11/18, before the 2:00 PM ET deadline. WDG's piece came in at $70,000 of the full proposal (the RFP's annual cap is $800,000). The 11/17 internal working session was held.",
       "updated_at": "2026-11-18",
-      "update_note": "Proposal submitted 11/18 by Maria Russell; WDG portion $70k"
+      "update_note": "Proposal submitted 11/18 by Maria Russell; WDG portion $70k",
+      "notes_bullets": [
+        "Submitted 11/18 by Maria Russell (REQ), before the 2:00 PM ET deadline",
+        "WDG's piece: $70,000 of the full proposal (annual cap $800,000)",
+        "Orals expected weeks of 1/25 and 2/5/2027; contract begins 4/1/2027 (1 year plus two 1-year renewals)",
+        "REQ owns the opportunity; WDG covers web and digital experience (section 2.3)",
+        "WDG focus: website and content audit, UX, accessibility, search, analytics, conversion paths, practical AI recommendations",
+        "Tier 2 (was a Tier 1 working assumption until 11/16)"
+      ]
     },
     {
       "proposal": "American Red Cross",
@@ -2115,7 +2226,15 @@
       "budget": "$200,000 to $325,000 (core rebuild; blended rate based on our current GSA rates)",
       "notes": "New RFP: full rebuild, redesign, and migration of preparecenter.org. Tier 1. Ab leads. Assigned team: Kurtis, Vajaah, Dario, Mary H. Our questions to Red Cross were sent 11/18. Ab noted we should price with a blended rate based on the GSA rates we currently house. Current budget range: $200,000 to $325,000 for the core rebuild. Ab confirmed our interest to bid with Red Cross by email (the intent step is an email requirement). Schedule: answers returned 11/20, proposals due 12/7 in the afternoon (confirmed; the RFP schedule table said 12/6), shortlisted vendor presentations week of 12/14, vendor selected by 12/31. Work expected to begin around Feb 2027, with launch targeted by mid-August 2027, plus a minimum 90-day defect warranty. Internally we are hands-off from 12/4. Top priority for the week of 11/30 (CRI, Aspire, and Red Cross proposals).",
       "updated_at": "2026-11-30",
-      "update_note": "Top priority this week (CRI, Aspire, Red Cross proposals)"
+      "update_note": "Top priority this week (CRI, Aspire, Red Cross proposals)",
+      "notes_bullets": [
+        "Proposal due Mon 12/7, afternoon; internal hands-off from 12/4",
+        "Full rebuild, redesign, and migration of preparecenter.org; Tier 1; Ab leads",
+        "Budget $200,000 to $325,000 for the core rebuild, priced at a blended rate based on our GSA rates",
+        "Team: Kurtis, Vajaah, Dario, Mary H.",
+        "Shortlisted vendor presentations week of 12/14; vendor selected by 12/31",
+        "Work begins about Feb 2027; launch by mid-August 2027; minimum 90-day defect warranty"
+      ]
     },
     {
       "proposal": "Virginia Tourism Corporation",
@@ -2130,7 +2249,16 @@
       "budget": "TBD (RFP requires one fixed price for all deliverables)",
       "notes": "New RFP being vetted. New WordPress site and theme for virginia.org plus three microsites (Groups, Sports, Meetings), content migration from the current CMS, performance benchmarks, and at least three months of post-launch support. Build is hosted in VTC's WP Engine account; launch within six months of award. Homiera and Ab registered for the mandatory virtual pre-proposal conference: proposals are accepted only from firms that attend (10:00 AM EST, Dec 8; roll call, acknowledge presence). Sealed hard-copy proposals only with flash drives; electronic submissions are not considered. Proposals are due Feb 3, 2027, 5:00 PM EST (the RFP cover sheet misprints the year as 2026). Offerors must be eVA registered. Contact: Ben Nicastro, WebsiteRFP2026@virginia.org.",
       "updated_at": "2026-11-16",
-      "update_note": "Tier set to 1"
+      "update_note": "Tier set to 1",
+      "notes_bullets": [
+        "Mandatory virtual pre-bid call Tue 12/8, 10:00 AM EST; only attendees may bid (Homiera and Ab registered)",
+        "Proposal due 2/3/2027, 5:00 PM EST (cover sheet misprints the year as 2026)",
+        "Sealed hard copies with flash drives only; electronic submissions not considered",
+        "Offerors must be eVA registered",
+        "Scope: new WordPress site and theme for virginia.org plus three microsites (Groups, Sports, Meetings), content migration, performance benchmarks, 3+ months post-launch support",
+        "Hosted in VTC's WP Engine; launch within 6 months of award",
+        "Contact: Ben Nicastro, WebsiteRFP2026@virginia.org"
+      ]
     },
     {
       "proposal": "NAI Global",
@@ -2145,7 +2273,16 @@
       "budget": "$250,000 to $350,000 (amended pricing submitted 12/4: $30,000 discovery; Phase 1 $250,000 to $350,000 total; optional $50,000 to $100,000 member site rollout phase)",
       "notes": "RFP comes from REQ, for whom NAI Global is a current client. Member association seeking a WordPress website design and build. NAI Global had signaled a $100,000 ceiling for the core project, but our read as of 11/17 is a comparable project to the Big I effort, if not bigger, at roughly $400,000+. Homiera will schedule a call with NAI Global and Ab while she prepares the proposal. Maria (REQ) is also scheduling a debrief with us on the RFP. REQ's work for NAI Global is PR and content. Scope: redesign the corporate site and modernize the platform behind roughly 74 member websites on WordPress, with a member-site reference architecture, data integrations (Buildout, api.naiglobal.com, Workvivo), migration, SEO/GEO, accessibility, and governance. NAI Global asks for the earliest credible launch window and does not prescribe a schedule. The RFP states no due date; confirm in the debrief. Update 11/18: Homiera, Ab, and Jake Rambo are meeting 11/19 with decision makers at NAI Global and REQ to learn more about their needs. Update 11/19: the meeting with NAI Global and REQ decision makers was held. Next action: Jake Rambo and Izzy regroup to get a technical walkthrough. Homiera is working on the proposal. Current budget assumption is about $400,000. Update 11/20: the proposal is due today, Friday 11/20. Budget range is $300,000 to $500,000. Update 11/23: the proposal was submitted on 11/23 (it slipped from 11/20). Proposed budget covers Phase 1 and discovery at $130,000 to $180,000. Update 11/30: follow-up responses to NAI Global are due tomorrow, 12/1. Ab owns them and they are drafted in Slack. Update 12/1: the follow-up responses were sent to Forrest this morning. Homiera is following up by end of day with a write-up of our technical handoff process, pending Josh writing it. Update 12/2: we had a call with NAI Global today and will follow up this week to walk them through our creative and strategic approach. About $50,000 will be cut from the Phase 2 (microsites) portion, because the members-site piece, once built, will be led and launched primarily by Izzy. Phase 1 and discovery pricing is unchanged. Update 12/4: amended pricing was submitted to NAI Global. Discovery is $30,000 and Phase 1 is $250,000 to $350,000 in total. The member site rollout phase is optional, at $50,000 to $100,000.",
       "updated_at": "2026-12-04",
-      "update_note": "Amended pricing submitted 12/4: discovery $30k, Phase 1 $250-350k total, optional $50-100k member site rollout"
+      "update_note": "Amended pricing submitted 12/4: discovery $30k, Phase 1 $250-350k total, optional $50-100k member site rollout",
+      "notes_bullets": [
+        "Amended proposal and pricing submitted 12/4",
+        "Pricing: $30,000 discovery; Phase 1 $250,000 to $350,000 total; optional member site rollout $50,000 to $100,000",
+        "Scope: redesign the corporate site and modernize the platform behind about 74 member WordPress sites",
+        "Includes member-site reference architecture, integrations (Buildout, api.naiglobal.com, Workvivo), migration, SEO/GEO, accessibility, governance",
+        "Izzy to lead and launch the member-site piece once it is built",
+        "RFP came through REQ (NAI is REQ's PR and content client); NAI had signaled a $100,000 ceiling for the core project",
+        "History: proposal submitted 11/23; follow-ups sent 12/1; call held 12/2"
+      ]
     },
     {
       "proposal": "Aspire Schools",
@@ -2160,7 +2297,14 @@
       "budget": "TBD",
       "notes": "New RFP for consideration. Aspire Schools, California. Owner, team, dates, and budget to be added. Update 11/19: questions for Aspire Public Schools are due tomorrow, Friday 11/20. Assigned for now: Josh B., Homiera, Ab. Update 11/23: our questions were sent to Aspire. Aspire will publish answers no later than 11/23. Proposal due date is unchanged at 12/4. Jake Rambo assigned as technical lead; Vajaah potentially providing strategic support. Update 11/23 (evening): Aspire published its Q&A. Mary H. added to support PM-related topics. Top priority for the week of 11/30 (CRI, Aspire, and Red Cross proposals). Update 11/30: Homiera and Ab own the proposal; budget TBD. Update 11/30: Aspire issued Addendum No. 2, revising the proposal due date from 12/4 to 12/9.",
       "updated_at": "2026-11-30",
-      "update_note": "Addendum No. 2: proposal due moved from 12/4 to 12/9"
+      "update_note": "Addendum No. 2: proposal due moved from 12/4 to 12/9",
+      "notes_bullets": [
+        "Proposal due Wed 12/9 (moved from 12/4 by Addendum No. 2)",
+        "Owners: Homiera and Ab; budget TBD",
+        "Team: Josh B., Jake Rambo (technical lead), Mary H. (PM support), Vajaah (possible strategy support)",
+        "Our questions sent; Aspire published its Q&A 11/23",
+        "California school network"
+      ]
     },
     {
       "proposal": "IFRS Foundation",
@@ -2175,7 +2319,15 @@
       "budget": "$11,700 (quote submitted)",
       "notes": "Inbound request from a former client. Lynne Chauncey reached out to Ab (Slack 11/15 and email) about a focused advisory UX review for the IFRS Foundation's Knowledge Hub (ifrs.org/sustainability/knowledge-hub). Their Education team is user testing a proposed information architecture, navigation and menu model, homepage, and prototype, and wants an external UX partner to independently review and stress-test the work before development. Focus areas: accessibility and UX best practice, findability across a large resource library, whether categories and menu structure make sense, the role of search, and any missed issues or opportunities. Expected output: a concise set of prioritized recommendations with reasoning on what to retain, change, or avoid, not new designs. Lynne asked for a short intro call with the Education team to walk through their work and hear how WDG would approach it, likely level of effort and timing, and availability. Ab confirmed we are open. Ab asked Mary Henkin to regroup with him on scoping and who should join. Timing, budget, and tier are not yet known; latest user research and an updated prototype are expected shortly. Update 11/19: a meeting with the IFRS Foundation is set for 12/2. Mary Henkin is running point. Zaid and Vajaah are also assigned (11/20). Priority for the week of 11/30: the IFRS call (12/2). Update 12/3: a quote of $11,700.00 was submitted to IFRS.",
       "updated_at": "2026-12-03",
-      "update_note": "Quote of $11,700 submitted; awaiting IFRS's decision"
+      "update_note": "Quote of $11,700 submitted; awaiting IFRS's decision",
+      "notes_bullets": [
+        "Quote of $11,700 submitted 12/3; awaiting decision",
+        "Advisory UX review of the IFRS Knowledge Hub; request from a former client (Lynne Chauncey to Ab)",
+        "Output: concise prioritized recommendations on what to retain, change, or avoid, not new designs",
+        "Focus: accessibility, findability, menu structure, role of search",
+        "Mary Henkin running point; Zaid and Vajaah assigned",
+        "Intro meeting held 12/2"
+      ]
     },
     {
       "proposal": "FactCheck.org",
@@ -2190,7 +2342,15 @@
       "budget": "$90,000 to $120,000 (target; blended rate of $165/hour, our UPenn partnership rate)",
       "notes": "New RFP for consideration, found on the UPenn Marketplace: website redesign for factcheck.org. Proposals due 12/11/2026. Current owner is Ab. Mary H. is PM lead for the proposal; Kurtis is technical lead; other team leads pending. Update 11/23: targeting a $90,000 to $120,000 budget range, priced at a $165/hour blended rate (our UPenn partnership rate). Tier 1. Mary H. supports PM-related topics. Update 11/30: FactCheck questions are to be submitted today by 5:00 PM. Posting details (11/30): event RFP202700035, released 11/18, questions close 11/30 at 5:00 PM EST (submitted through the event's Questions & Answers link), proposals close 12/11 at 5:00 PM EST. Contact: Emily Witheridge, emwith@upenn.edu. Update 12/1: our questions were submitted through the UPenn portal.",
       "updated_at": "2026-12-01",
-      "update_note": "Questions submitted via the UPenn portal"
+      "update_note": "Questions submitted via the UPenn portal",
+      "notes_bullets": [
+        "Proposal due Fri 12/11, 5:00 PM EST (UPenn Marketplace, event RFP202700035)",
+        "Questions submitted through the portal (closed 11/30)",
+        "Budget target $90,000 to $120,000 at a $165/hour blended rate (UPenn partnership rate); Tier 1",
+        "Owner: Ab. PM lead: Mary H. Technical lead: Kurtis. Other leads pending",
+        "Website redesign for factcheck.org",
+        "Contact: Emily Witheridge, emwith@upenn.edu"
+      ]
     },
     {
       "proposal": "USIP",
@@ -2207,7 +2367,13 @@
       "updated_at": "2026-11-23",
       "update_note": "USIP signed and closed 11/23 ($45,250); PM Josh Brittenham",
       "pm": "Josh Brittenham",
-      "close_date": "2026-11-23"
+      "close_date": "2026-11-23",
+      "notes_bullets": [
+        "Signed and closed 11/23: $45,250 total",
+        "SMS $30,000 (12 months); PSP 50 hours at $205 ($10,250, 12 months); $5,000 onboarding audit and documentation of usip.org",
+        "PM: Josh Brittenham; onboarding being scheduled",
+        "USIP is moving to Pantheon; the migration is done by Pantheon"
+      ]
     },
     {
       "proposal": "CRI",
@@ -2222,7 +2388,14 @@
       "budget": "$68,000 (proposed budget; ongoing support priced separately: SMS $1,500/month, PSP $200/hour with a 50-hour minimum; Pressable hosting recommended at $350/month)",
       "notes": "New RFP: redesign of cir-usa.org to replace the 'old website' impression, launch CIR's new brand, organize cases, news and other material, work well on mobile and meet recognized accessibility standards, improve search and AI discovery, and let staff update content and make minor visual changes. Proposals should cover content and usability, search visibility and AI discovery, accessibility, maintenance and support (including ongoing fees and ownership of domain, content, and accounts), plus a detailed budget with phasing options. Tier 3. Proposal due 12/2. Owned by Homiera and Ab. Top priority for the week of 11/30 (CRI, Aspire, and Red Cross proposals). Update 11/30: budget is under $70,000. No questions were sent to CIR. Update 12/2: the proposal is in progress and will be submitted today. Update 12/2: proposed budget is $68,000. Support is set at $1,500 per month for SMS and $200 per hour for PSP with a 50-hour minimum. Pressable is recommended for hosting at $350 per month. Update 12/2: the CIR proposal deck was sent on 12/2.",
       "updated_at": "2026-12-02",
-      "update_note": "Proposal deck sent 12/2; awaiting CIR's decision"
+      "update_note": "Proposal deck sent 12/2; awaiting CIR's decision",
+      "notes_bullets": [
+        "Proposal deck sent 12/2; awaiting CIR's decision (Tier 3)",
+        "Budget $68,000; support priced separately: SMS $1,500/month, PSP $200/hour with 50-hour minimum, Pressable hosting recommended at $350/month",
+        "Scope: redesign cir-usa.org with a new brand, organized cases and news, mobile and accessibility, search and AI discovery, staff-editable content",
+        "Owners: Homiera and Ab",
+        "No questions were sent to CIR"
+      ]
     }
   ],
   "focus": {
