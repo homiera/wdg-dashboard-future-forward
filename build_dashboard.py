@@ -33,7 +33,7 @@ CONTRACTING = {"Columbia Association", "Heritage Action", "Heritage.org", "Appal
 # Technology Fund ("pending OTF's next steps"). UAE Embassy's "pending ...
 # decision" is WDG's own internal/legal call, not the client's, so it's
 # left out of this set on purpose.
-AWAITING_DECISION = {"NLC", "Open Technology Fund", "Fairfax County EDA", "NAI Global", "CRI", "IFRS Foundation"}   # per Homiera 11/18: nothing pending on our side
+AWAITING_DECISION = {"NLC", "Open Technology Fund", "Fairfax County EDA", "NAI Global", "CRI", "IFRS Foundation", "American Red Cross"}   # per Homiera 11/18: nothing pending on our side
 
 # Per-pursuit badge text for the "In Flight" bucket, per Homiera 10/28.
 # Falls back to "In Flight" for anything not listed here. This also drives
@@ -41,7 +41,7 @@ AWAITING_DECISION = {"NLC", "Open Technology Fund", "Fairfax County EDA", "NAI G
 # a card lands in on the grouped-by-stage layout per Homiera + Dario 10/28.
 STATUS_OVERRIDE = {
     # In progress per Homiera 11/19
-    "American Red Cross": "In Progress", "Aspire Schools": "In Progress", "FactCheck.org": "In Progress",
+    "American Red Cross": "Submitted", "Aspire Schools": "In Progress", "FactCheck.org": "In Progress",
     "IFRS Foundation": "Submitted", "Virginia Tourism Corporation": "In Progress",
     "Fairfax County EDA": "Submitted",
     "NAI Global": "Submitted",

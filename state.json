@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-08",
   "focus_note": "- UAE Embassy is back under consideration after being marked withdrawn Oct 19. Due Nov 5, still pending Agital legal and Ab's go/no-go.\n- Open Technology Fund and AKF were both submitted this week (OTF Thu Oct 22, AKF Fri night Oct 23); both confirmed received. Both now awaiting the prospect's next steps.\n- ARC has a presentation meeting Thu Oct 29: 10-minute overview, rest of the hour is ARC's Q&A. Ab confirming attendees.\n- Tinuiti's case-study spec deck was submitted Fri morning Oct 23. Walk-through presentation set for Wed Oct 28, 2-4pm Central; Doug is out, Vajaah/Dario assumed (Ab to confirm).\n- Heritage.org's Stephanie sent a list of follow-up questions after last week's in-person meeting; Ab is drafting responses. Heritage Action (a separate engagement) has discovery complete and is closing on its Phase 2 SOW.\n- Columbia Association remains in contracting.\n- Community of Christ: lost (Homiera confirmed Oct 26); no reason or winning vendor given yet. NLC: no new update this week, still reviewing internally.",
   "rows": [
     {
@@ -1414,9 +1414,9 @@
       "milestone": "Proposal due, 5:00 PM ET",
       "type": "Prospect-set",
       "owner": "Ab",
-      "status": "Open",
+      "status": "Complete",
       "marker": "HARD DEADLINE",
-      "notes": "Confirmed 12/7 (RFP schedule table listed 12/6). Internally hands-off from 12/4.",
+      "notes": "Submitted (by 12/8).",
       "tag": ""
     },
     {
@@ -1426,7 +1426,7 @@
       "milestone": "Answers to questions returned to offerors",
       "type": "Prospect-set",
       "owner": "Red Cross",
-      "status": "Open",
+      "status": "Complete",
       "marker": "",
       "notes": "5:00 PM ET.",
       "tag": ""
@@ -1435,7 +1435,7 @@
       "date": "2026-12-14",
       "through": "2026-12-18",
       "proposal": "American Red Cross",
-      "milestone": "Shortlisted vendor presentations",
+      "milestone": "Shortlisted vendor presentations (only if shortlisted)",
       "type": "Prospect-set",
       "owner": "Ab",
       "status": "Open",
@@ -1714,7 +1714,7 @@
       "milestone": "Internal hands-off (proposal locked for submission)",
       "type": "Internal (team-set)",
       "owner": "Ab, Homiera",
-      "status": "Open",
+      "status": "Complete",
       "marker": "",
       "notes": "Team stops editing; submission prep only.",
       "tag": ""
@@ -2229,22 +2229,22 @@
       "proposal": "American Red Cross",
       "client": "American Red Cross, Prepare Center Rebuild (preparecenter.org)",
       "type": "RFP",
-      "stage": "Pursuing (Tier 1); proposal due Mon 12/7 (PM); internal hands-off 12/4",
+      "stage": "Submitted; awaiting Red Cross's decision (shortlisted vendor presentations week of 12/14)",
       "key_date": null,
       "key_detail": null,
       "submit_to": "Red Cross Supply Chain Management (per RFP)",
       "owners": "Ab, Kurtis, Vajaah, Dario, Mary H.",
       "named_staff": "Ab, Kurtis, Vajaah, Dario, Mary H.",
-      "budget": "$200,000 to $325,000 (core rebuild; blended rate based on our current GSA rates)",
-      "notes": "New RFP: full rebuild, redesign, and migration of preparecenter.org. Tier 1. Ab leads. Assigned team: Kurtis, Vajaah, Dario, Mary H. Our questions to Red Cross were sent 11/18. Ab noted we should price with a blended rate based on the GSA rates we currently house. Current budget range: $200,000 to $325,000 for the core rebuild. Ab confirmed our interest to bid with Red Cross by email (the intent step is an email requirement). Schedule: answers returned 11/20, proposals due 12/7 in the afternoon (confirmed; the RFP schedule table said 12/6), shortlisted vendor presentations week of 12/14, vendor selected by 12/31. Work expected to begin around Feb 2027, with launch targeted by mid-August 2027, plus a minimum 90-day defect warranty. Internally we are hands-off from 12/4. Top priority for the week of 11/30 (CRI, Aspire, and Red Cross proposals).",
-      "updated_at": "2026-11-30",
-      "update_note": "Top priority this week (CRI, Aspire, Red Cross proposals)",
+      "budget": "$209,000 (core project, as submitted); SMS $24,000; hourly rate $185",
+      "notes": "New RFP: full rebuild, redesign, and migration of preparecenter.org. Tier 1. Ab leads. Assigned team: Kurtis, Vajaah, Dario, Mary H. Our questions to Red Cross were sent 11/18. Ab noted we should price with a blended rate based on the GSA rates we currently house. Current budget range: $200,000 to $325,000 for the core rebuild. Ab confirmed our interest to bid with Red Cross by email (the intent step is an email requirement). Schedule: answers returned 11/20, proposals due 12/7 in the afternoon (confirmed; the RFP schedule table said 12/6), shortlisted vendor presentations week of 12/14, vendor selected by 12/31. Work expected to begin around Feb 2027, with launch targeted by mid-August 2027, plus a minimum 90-day defect warranty. Internally we are hands-off from 12/4. Top priority for the week of 11/30 (CRI, Aspire, and Red Cross proposals). Update 12/8: the proposal was submitted. Core project $209,000; SMS $24,000; hourly rate $185.",
+      "updated_at": "2026-12-08",
+      "update_note": "Proposal submitted: $209k core, SMS $24k, $185/hr",
       "notes_bullets": [
-        "Proposal due Mon 12/7, afternoon; internal hands-off from 12/4",
+        "Proposal submitted; awaiting Red Cross's decision",
+        "Submitted pricing: $209,000 core project; SMS $24,000; hourly rate $185",
         "Full rebuild, redesign, and migration of preparecenter.org; Tier 1; Ab leads",
-        "Budget $200,000 to $325,000 for the core rebuild, priced at a blended rate based on our GSA rates",
         "Team: Kurtis, Vajaah, Dario, Mary H.",
-        "Shortlisted vendor presentations week of 12/14; vendor selected by 12/31",
+        "Shortlisted vendor presentations week of 12/14 (if we are shortlisted); vendor selected by 12/31",
         "Work begins about Feb 2027; launch by mid-August 2027; minimum 90-day defect warranty"
       ]
     },
