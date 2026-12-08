@@ -24,7 +24,7 @@ def fmt_date(d):
 LOST = {"PHI", "AGA", "Community of Christ", "UAE Embassy"}
 WON = {"Columbia Association", "Heritage Action", "Heritage.org", "Appalachian Regional Commission", "USIP"}       # used for win-rate (decided bids)
 PAUSED = {"Tinuiti", "GSA.gov", "Studio.One"}   # client paused the process; shown in the Pre-RFPs & Under Consideration section
-PRE_RFP = {"Aspen Digital", "GSA.gov"}
+PRE_RFP = {"GSA.gov"}
 CONTRACTING = {"Columbia Association", "Heritage Action", "Heritage.org", "Appalachian Regional Commission", "USIP"}   # status shown as "In Contract"
 # Manual call, not derived from a status field: these are the pursuits whose
 # own stage text says the proposal is submitted and WDG is waiting on the
@@ -41,7 +41,7 @@ AWAITING_DECISION = {"NLC", "Open Technology Fund", "Fairfax County EDA", "NAI G
 # a card lands in on the grouped-by-stage layout per Homiera + Dario 10/28.
 STATUS_OVERRIDE = {
     # In progress per Homiera 11/19
-    "American Red Cross": "Submitted", "Aspire Schools": "In Progress", "FactCheck.org": "In Progress",
+    "American Red Cross": "Submitted", "Aspen Digital": "In Progress", "Aspire Schools": "In Progress", "FactCheck.org": "In Progress",
     "IFRS Foundation": "Submitted", "Virginia Tourism Corporation": "In Progress",
     "Fairfax County EDA": "Submitted",
     "NAI Global": "Submitted",
@@ -89,7 +89,7 @@ OWNER = {
     "Heritage.org": "Ab",
     "NTSB": "Homiera",
     "UAE Embassy": "Homiera",
-    "Aspen Digital": "Kurt Shadle",
+    "Aspen Digital": "Michael Feder, Kurt Shadle",
     "GSA.gov": "Homiera",
     "NLC": "Ab",
     "Studio.One": "Ab",

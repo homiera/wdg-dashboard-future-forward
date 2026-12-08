@@ -778,7 +778,7 @@
       "milestone": "Helping shape Aspen Digital's RFP (week of Oct 13)",
       "type": "Pre-RFP relationship",
       "owner": "TBD",
-      "status": "Confirm",
+      "status": "Complete",
       "marker": "",
       "notes": "New opportunity surfaced Oct 13 with WDG's existing client contacts at the Aspen Institute. WDG is talking with Aspen Digital this week to help shape their RFP before it's issued. No RFP document, scope, budget, or timeline exists yet.",
       "tag": ""
@@ -1850,6 +1850,42 @@
       "marker": "",
       "notes": "Per Homiera 12/8.",
       "tag": "DEADLINE"
+    },
+    {
+      "date": "2026-12-10",
+      "through": null,
+      "proposal": "Aspen Digital",
+      "milestone": "Internal working session: Aspen Digital proposal",
+      "type": "Internal (team-set)",
+      "owner": "Michael Feder, Kurt Shadle, Vajaah, Kurtis Shaner, Zaid",
+      "status": "Open",
+      "marker": "",
+      "notes": "Per Homiera 12/8.",
+      "tag": "MEETING"
+    },
+    {
+      "date": "2026-12-11",
+      "through": null,
+      "proposal": "Aspen Digital",
+      "milestone": "Questions to Aspen Digital due, end of day",
+      "type": "Prospect-set",
+      "owner": "Michael Feder, Kurt Shadle",
+      "status": "Open",
+      "marker": "",
+      "notes": "Send to Amy Schenk (amy.schenk@aspeninstitute.org).",
+      "tag": ""
+    },
+    {
+      "date": "2026-12-22",
+      "through": null,
+      "proposal": "Aspen Digital",
+      "milestone": "Proposal due",
+      "type": "Prospect-set",
+      "owner": "Michael Feder, Kurt Shadle",
+      "status": "Open",
+      "marker": "HARD DEADLINE",
+      "notes": "Response deadline per the RFP. Time of day not stated in the RFP.",
+      "tag": ""
     }
   ],
   "summary": [
@@ -2133,22 +2169,28 @@
     },
     {
       "proposal": "Aspen Digital",
-      "client": "Aspen Digital (relationship via Aspen Institute)",
-      "type": "Pre-RFP relationship",
-      "stage": "Our team drafted their RFP; in internal review",
+      "client": "Aspen Digital, The Aspen Institute (aspendigital.org)",
+      "type": "RFP",
+      "stage": "RFP received 12/8; questions due EOD 12/11; internal working session 12/10; proposal due 12/22",
       "key_date": null,
-      "key_detail": "No RFP issued yet",
-      "submit_to": "TBD",
-      "owners": "Kurt Shadle, Ab, Vajaah",
-      "named_staff": "Kurt Shadle, Ab, Vajaah",
-      "budget": "TBD",
-      "notes": "New as of Oct 13. Talking with Aspen Digital/Aspen Institute contacts this week to help shape their RFP before it's issued. No document, budget, or dates exist yet \u2014 nothing to commit to on paper. Update 11/13: our team has drafted the RFP and it is in internal review.",
-      "updated_at": "2026-11-13",
-      "update_note": "RFP drafted by our team; in internal review",
+      "key_detail": null,
+      "submit_to": "Amy Schenk, Aspen Digital (amy.schenk@aspeninstitute.org)",
+      "owners": "Michael Feder, Kurt Shadle (leads); Vajaah (strategy); Kurtis Shaner (technical); Zaid (proposal deck build)",
+      "named_staff": "Michael Feder, Kurt Shadle (leads); Vajaah (strategy); Kurtis Shaner (technical); Zaid (proposal deck build)",
+      "budget": "$115,000 to $275,000 (Aspen Digital's stated first-year range for re-design and maintenance)",
+      "notes": "New as of Oct 13. Talking with Aspen Digital/Aspen Institute contacts this week to help shape their RFP before it's issued. No document, budget, or dates exist yet \u2014 nothing to commit to on paper. Update 11/13: our team has drafted the RFP and it is in internal review. Update 12/8: the RFP was received. Website maintenance, re-design, and development for the aspendigital.org WordPress multi-site (hosted on the Aspen Institute's Pantheon). Response deadline 12/22. Aspen Digital anticipates $115,000 to $275,000 in the first year and welcomes phased pricing options. Michael Feder and Kurt Shadle lead; Vajaah on strategy; Kurtis Shaner on technical; Zaid supports the proposal deck build. Questions are due end of day 12/11. Internal working session 12/10.",
+      "updated_at": "2026-12-08",
+      "update_note": "RFP received: due 12/22; questions due 12/11; budget $115-275k; team named",
       "notes_bullets": [
-        "Our team drafted their RFP; in internal review (as of 11/13)",
-        "We are helping shape the RFP before it is issued",
-        "No budget or dates yet"
+        "RFP received 12/8; proposal due 12/22",
+        "Questions due end of day 12/11; internal working session 12/10",
+        "Budget: $115,000 to $275,000 in year one (re-design plus maintenance); phased pricing options welcome",
+        "Leads: Michael Feder and Kurt Shadle. Strategy: Vajaah. Technical: Kurtis Shaner. Proposal deck: Zaid",
+        "Scope: re-design the aspendigital.org WordPress multi-site (hosted on the Aspen Institute's Pantheon), revamped brand guidelines, usability fixes, staging site, WCAG 2.2 AA (AAA preferred), staff training, annual upkeep contract (72-hour response)",
+        "Must include: 3-5 portfolio examples of WordPress multi-sites for think tanks or research institutions; subcontracting disclosure; fee and expense breakdown",
+        "Requirement: on-staff accessibility expert with credentials",
+        "Complete in six months or fewer; contract review takes about two weeks",
+        "Send questions and proposal to Amy Schenk (amy.schenk@aspeninstitute.org)"
       ]
     },
     {
