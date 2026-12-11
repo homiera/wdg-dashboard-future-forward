@@ -2215,16 +2215,17 @@
       "type": "Submitted",
       "stage": "Submitted — 2nd Round presentation held, pending decision",
       "key_date": null,
-      "key_detail": "Pending decision; no next date set",
+      "key_detail": "Decision likely not until January 2027",
       "submit_to": "Not applicable",
       "owners": "Vajaah, Jake Reid, Dario, Kurtis, Doug, Ab, Homiera",
       "named_staff": "TBD",
       "budget": "$348,500",
-      "notes": "Proposal submitted 08/31. 2nd Round Presentation was on 10/14/2026. Pending decision. Update 11/19: Ab is having lunch with NLC after Thanksgiving (date TBD).",
-      "updated_at": "2026-11-19",
-      "update_note": "Ab having lunch with NLC after Thanksgiving (date TBD)",
+      "notes": "Proposal submitted 08/31. 2nd Round Presentation was on 10/14/2026. Pending decision. Update 11/19: Ab is having lunch with NLC after Thanksgiving (date TBD). Update 12/11: NLC likely won't make a decision until January 2027.",
+      "updated_at": "2026-12-11",
+      "update_note": "Decision likely not until January 2027",
       "notes_bullets": [
         "2nd round presentation held 10/14; decision pending",
+        "Decision likely not until January 2027 (as of 12/11)",
         "Ab having lunch with NLC after Thanksgiving (date TBD)",
         "Submitted 8/31"
       ]
